@@ -1,0 +1,1501 @@
+Institute_ID,Document_Name,Submission_Date,Verification_Status,Verification_Date,Remarks
+INST0001,Affiliation Certificate,2024-03-13,Submitted,,No issues
+INST0001,Land Documents,2024-03-01,Submitted,2024-04-16,No issues
+INST0001,Building Completion Certificate,2024-05-10,Under Verification,,No issues
+INST0001,Faculty Appointment Letters,2024-04-11,Rejected,2024-05-04,Requires resubmission
+INST0001,Lab Equipment List,2024-10-31,Approved,,No issues
+INST0001,Library Holdings Report,2024-10-29,Pending Review,,No issues
+INST0001,Audited Financial Statements,2024-05-28,Resubmission Required,2024-07-08,No issues
+INST0001,NAAC/NBA Accreditation Certificate,2024-07-18,Submitted,,No issues
+INST0001,Fire Safety NOC,2024-02-28,Approved,2024-04-17,Requires resubmission
+INST0001,Hostel Approval Letter,2024-09-22,Approved,2024-10-13,No issues
+INST0001,Anti-Ragging Policy Document,2024-09-06,Rejected,2024-09-25,No issues
+INST0001,Grievance Redressal Policy,2024-06-24,Pending Review,,No issues
+INST0001,UGC/AICTE Approval Letter,2024-03-22,Pending Review,2024-05-17,No issues
+INST0001,Minority Status Certificate,2024-04-12,Pending Review,,No issues
+INST0001,Annual Report,2024-10-27,Rejected,,No issues
+INST0002,Affiliation Certificate,2024-07-01,Submitted,2024-08-13,No issues
+INST0002,Land Documents,2024-07-28,Approved,2024-09-15,No issues
+INST0002,Building Completion Certificate,2024-11-06,Resubmission Required,2024-12-14,Requires resubmission
+INST0002,Faculty Appointment Letters,2024-09-25,Pending Review,2024-10-31,Requires resubmission
+INST0002,Lab Equipment List,2024-10-28,Rejected,2024-12-20,Requires resubmission
+INST0002,Library Holdings Report,2024-08-23,Submitted,2024-10-10,No issues
+INST0002,Audited Financial Statements,2024-12-24,Resubmission Required,2024-12-29,Requires resubmission
+INST0002,NAAC/NBA Accreditation Certificate,2024-05-21,Approved,,No issues
+INST0002,Fire Safety NOC,2024-10-19,Submitted,,No issues
+INST0002,Hostel Approval Letter,2024-03-13,Submitted,,No issues
+INST0002,Anti-Ragging Policy Document,2024-05-19,Rejected,2024-06-29,No issues
+INST0002,Grievance Redressal Policy,2024-07-16,Pending Review,2024-09-04,No issues
+INST0002,UGC/AICTE Approval Letter,2024-08-13,Under Verification,,Requires resubmission
+INST0002,Minority Status Certificate,2024-03-12,Rejected,2024-05-09,No issues
+INST0002,Annual Report,2024-11-25,Submitted,,No issues
+INST0003,Affiliation Certificate,2024-08-28,Rejected,2024-09-07,Requires resubmission
+INST0003,Land Documents,2024-02-16,Submitted,,No issues
+INST0003,Building Completion Certificate,2024-08-28,Approved,,No issues
+INST0003,Faculty Appointment Letters,2024-12-03,Pending Review,2024-12-31,No issues
+INST0003,Lab Equipment List,2024-09-25,Submitted,,No issues
+INST0003,Library Holdings Report,2024-12-22,Submitted,,No issues
+INST0003,Audited Financial Statements,2024-05-02,Submitted,,Requires resubmission
+INST0003,NAAC/NBA Accreditation Certificate,2024-08-13,Submitted,2024-08-26,No issues
+INST0003,Fire Safety NOC,2024-08-13,Resubmission Required,2024-09-01,No issues
+INST0003,Hostel Approval Letter,2024-06-24,Rejected,2024-07-04,No issues
+INST0003,Anti-Ragging Policy Document,2024-10-10,Submitted,,Requires resubmission
+INST0003,Grievance Redressal Policy,2024-10-27,Pending Review,2024-11-29,No issues
+INST0003,UGC/AICTE Approval Letter,2024-02-25,Pending Review,2024-04-09,No issues
+INST0003,Minority Status Certificate,2024-10-15,Under Verification,2024-11-07,No issues
+INST0003,Annual Report,2024-02-28,Rejected,,No issues
+INST0004,Affiliation Certificate,2024-12-10,Pending Review,2025-01-19,No issues
+INST0004,Land Documents,2024-01-07,Approved,2024-02-25,No issues
+INST0004,Building Completion Certificate,2024-01-31,Pending Review,2024-02-14,No issues
+INST0004,Faculty Appointment Letters,2024-02-08,Under Verification,,No issues
+INST0004,Lab Equipment List,2024-03-17,Approved,2024-04-29,No issues
+INST0004,Library Holdings Report,2024-02-15,Submitted,2024-03-31,Requires resubmission
+INST0004,Audited Financial Statements,2024-12-19,Rejected,2025-01-16,No issues
+INST0004,NAAC/NBA Accreditation Certificate,2024-11-21,Approved,,No issues
+INST0004,Fire Safety NOC,2024-11-14,Resubmission Required,2024-12-03,No issues
+INST0004,Hostel Approval Letter,2024-10-04,Under Verification,2024-11-09,Requires resubmission
+INST0004,Anti-Ragging Policy Document,2024-08-06,Under Verification,,Requires resubmission
+INST0004,Grievance Redressal Policy,2024-07-11,Pending Review,,No issues
+INST0004,UGC/AICTE Approval Letter,2024-09-26,Under Verification,2024-10-29,No issues
+INST0004,Minority Status Certificate,2024-08-14,Rejected,2024-08-30,Requires resubmission
+INST0004,Annual Report,2024-05-13,Pending Review,2024-06-18,No issues
+INST0005,Affiliation Certificate,2024-01-26,Approved,,No issues
+INST0005,Land Documents,2024-04-08,Rejected,2024-05-21,No issues
+INST0005,Building Completion Certificate,2024-10-14,Resubmission Required,,No issues
+INST0005,Faculty Appointment Letters,2024-01-27,Under Verification,2024-03-15,No issues
+INST0005,Lab Equipment List,2024-10-29,Resubmission Required,2024-11-22,No issues
+INST0005,Library Holdings Report,2024-09-13,Approved,2024-10-25,No issues
+INST0005,Audited Financial Statements,2024-11-15,Under Verification,2024-12-13,No issues
+INST0005,NAAC/NBA Accreditation Certificate,2024-07-26,Submitted,2024-09-14,No issues
+INST0005,Fire Safety NOC,2024-11-04,Pending Review,,No issues
+INST0005,Hostel Approval Letter,2024-07-17,Rejected,2024-09-03,No issues
+INST0005,Anti-Ragging Policy Document,2024-02-15,Resubmission Required,2024-03-20,No issues
+INST0005,Grievance Redressal Policy,2024-08-23,Submitted,,No issues
+INST0005,UGC/AICTE Approval Letter,2024-11-14,Rejected,2025-01-10,No issues
+INST0005,Minority Status Certificate,2024-03-12,Submitted,2024-03-29,Requires resubmission
+INST0005,Annual Report,2024-09-30,Resubmission Required,2024-10-22,No issues
+INST0006,Affiliation Certificate,2024-06-14,Rejected,,No issues
+INST0006,Land Documents,2024-04-11,Resubmission Required,2024-04-26,No issues
+INST0006,Building Completion Certificate,2024-02-10,Submitted,,No issues
+INST0006,Faculty Appointment Letters,2024-03-20,Under Verification,2024-04-21,No issues
+INST0006,Lab Equipment List,2024-08-29,Submitted,2024-09-04,Requires resubmission
+INST0006,Library Holdings Report,2024-03-17,Resubmission Required,,No issues
+INST0006,Audited Financial Statements,2024-06-14,Approved,2024-08-03,No issues
+INST0006,NAAC/NBA Accreditation Certificate,2024-04-15,Submitted,,No issues
+INST0006,Fire Safety NOC,2024-11-12,Submitted,2024-11-22,No issues
+INST0006,Hostel Approval Letter,2024-12-24,Approved,2025-02-07,No issues
+INST0006,Anti-Ragging Policy Document,2024-11-23,Resubmission Required,2024-12-17,No issues
+INST0006,Grievance Redressal Policy,2024-01-07,Under Verification,2024-01-27,No issues
+INST0006,UGC/AICTE Approval Letter,2024-01-22,Submitted,2024-01-29,Requires resubmission
+INST0006,Minority Status Certificate,2024-01-14,Resubmission Required,,No issues
+INST0006,Annual Report,2024-01-12,Rejected,,No issues
+INST0007,Affiliation Certificate,2024-05-26,Rejected,2024-07-05,Requires resubmission
+INST0007,Land Documents,2024-04-28,Pending Review,2024-06-03,Requires resubmission
+INST0007,Building Completion Certificate,2024-07-29,Submitted,,No issues
+INST0007,Faculty Appointment Letters,2024-07-20,Resubmission Required,2024-08-22,Requires resubmission
+INST0007,Lab Equipment List,2024-12-18,Resubmission Required,2025-02-09,No issues
+INST0007,Library Holdings Report,2024-01-24,Under Verification,2024-02-01,No issues
+INST0007,Audited Financial Statements,2024-01-20,Submitted,2024-03-14,No issues
+INST0007,NAAC/NBA Accreditation Certificate,2024-04-14,Approved,2024-06-10,No issues
+INST0007,Fire Safety NOC,2024-03-06,Resubmission Required,2024-04-15,No issues
+INST0007,Hostel Approval Letter,2024-08-30,Rejected,2024-10-27,No issues
+INST0007,Anti-Ragging Policy Document,2024-08-24,Submitted,2024-09-18,Requires resubmission
+INST0007,Grievance Redressal Policy,2024-01-08,Approved,2024-02-11,No issues
+INST0007,UGC/AICTE Approval Letter,2024-11-29,Rejected,2025-01-09,Requires resubmission
+INST0007,Minority Status Certificate,2024-02-10,Under Verification,,No issues
+INST0007,Annual Report,2024-01-14,Under Verification,2024-02-12,No issues
+INST0008,Affiliation Certificate,2024-11-21,Submitted,2024-12-20,No issues
+INST0008,Land Documents,2024-06-11,Under Verification,2024-06-16,Requires resubmission
+INST0008,Building Completion Certificate,2024-10-27,Pending Review,,No issues
+INST0008,Faculty Appointment Letters,2024-04-27,Approved,,No issues
+INST0008,Lab Equipment List,2024-11-27,Rejected,2024-12-02,No issues
+INST0008,Library Holdings Report,2024-06-19,Under Verification,2024-08-16,No issues
+INST0008,Audited Financial Statements,2024-04-16,Under Verification,2024-05-27,No issues
+INST0008,NAAC/NBA Accreditation Certificate,2024-04-29,Resubmission Required,2024-05-31,No issues
+INST0008,Fire Safety NOC,2024-11-29,Rejected,,No issues
+INST0008,Hostel Approval Letter,2024-10-11,Resubmission Required,2024-11-19,Requires resubmission
+INST0008,Anti-Ragging Policy Document,2024-02-28,Pending Review,2024-04-21,Requires resubmission
+INST0008,Grievance Redressal Policy,2024-10-02,Pending Review,2024-10-30,Requires resubmission
+INST0008,UGC/AICTE Approval Letter,2024-08-04,Pending Review,2024-09-16,No issues
+INST0008,Minority Status Certificate,2024-10-20,Resubmission Required,,No issues
+INST0008,Annual Report,2024-12-01,Approved,2025-01-29,Requires resubmission
+INST0009,Affiliation Certificate,2024-09-20,Resubmission Required,,No issues
+INST0009,Land Documents,2024-03-26,Submitted,,No issues
+INST0009,Building Completion Certificate,2024-08-05,Approved,2024-09-08,No issues
+INST0009,Faculty Appointment Letters,2024-01-26,Submitted,2024-03-10,Requires resubmission
+INST0009,Lab Equipment List,2024-11-23,Submitted,2024-12-01,No issues
+INST0009,Library Holdings Report,2024-10-13,Rejected,2024-12-09,No issues
+INST0009,Audited Financial Statements,2024-08-07,Resubmission Required,,No issues
+INST0009,NAAC/NBA Accreditation Certificate,2024-06-09,Rejected,2024-07-31,No issues
+INST0009,Fire Safety NOC,2024-03-17,Pending Review,,No issues
+INST0009,Hostel Approval Letter,2024-04-11,Pending Review,2024-05-23,No issues
+INST0009,Anti-Ragging Policy Document,2024-03-22,Pending Review,2024-04-18,No issues
+INST0009,Grievance Redressal Policy,2024-05-08,Resubmission Required,,No issues
+INST0009,UGC/AICTE Approval Letter,2024-07-31,Approved,2024-08-16,No issues
+INST0009,Minority Status Certificate,2024-11-11,Submitted,2024-12-18,No issues
+INST0009,Annual Report,2024-10-17,Approved,,No issues
+INST0010,Affiliation Certificate,2024-04-19,Resubmission Required,2024-04-25,No issues
+INST0010,Land Documents,2024-03-25,Approved,2024-05-16,No issues
+INST0010,Building Completion Certificate,2024-04-26,Under Verification,2024-05-25,Requires resubmission
+INST0010,Faculty Appointment Letters,2024-10-30,Under Verification,2024-12-17,No issues
+INST0010,Lab Equipment List,2024-12-08,Under Verification,2025-01-31,No issues
+INST0010,Library Holdings Report,2024-01-21,Rejected,,No issues
+INST0010,Audited Financial Statements,2024-10-07,Under Verification,2024-12-01,No issues
+INST0010,NAAC/NBA Accreditation Certificate,2024-10-01,Rejected,,No issues
+INST0010,Fire Safety NOC,2024-02-21,Under Verification,2024-03-25,No issues
+INST0010,Hostel Approval Letter,2024-05-23,Resubmission Required,,No issues
+INST0010,Anti-Ragging Policy Document,2024-03-17,Resubmission Required,2024-04-15,Requires resubmission
+INST0010,Grievance Redressal Policy,2024-12-16,Rejected,2025-01-28,Requires resubmission
+INST0010,UGC/AICTE Approval Letter,2024-11-07,Under Verification,2024-12-23,No issues
+INST0010,Minority Status Certificate,2024-09-19,Rejected,2024-11-06,No issues
+INST0010,Annual Report,2024-05-20,Rejected,2024-07-17,No issues
+INST0011,Affiliation Certificate,2024-01-26,Approved,,Requires resubmission
+INST0011,Land Documents,2024-04-30,Submitted,2024-05-12,No issues
+INST0011,Building Completion Certificate,2024-10-19,Pending Review,2024-11-16,No issues
+INST0011,Faculty Appointment Letters,2024-06-15,Pending Review,2024-07-07,No issues
+INST0011,Lab Equipment List,2024-08-29,Submitted,,No issues
+INST0011,Library Holdings Report,2024-08-13,Submitted,2024-09-07,Requires resubmission
+INST0011,Audited Financial Statements,2024-10-19,Pending Review,2024-11-20,No issues
+INST0011,NAAC/NBA Accreditation Certificate,2024-03-18,Approved,2024-04-16,No issues
+INST0011,Fire Safety NOC,2024-09-19,Approved,2024-09-26,No issues
+INST0011,Hostel Approval Letter,2024-06-15,Under Verification,2024-06-30,No issues
+INST0011,Anti-Ragging Policy Document,2024-03-08,Rejected,2024-04-23,Requires resubmission
+INST0011,Grievance Redressal Policy,2024-08-19,Pending Review,2024-09-28,No issues
+INST0011,UGC/AICTE Approval Letter,2024-12-18,Submitted,,No issues
+INST0011,Minority Status Certificate,2024-09-25,Under Verification,2024-10-01,No issues
+INST0011,Annual Report,2024-01-27,Resubmission Required,2024-02-08,No issues
+INST0012,Affiliation Certificate,2024-03-07,Resubmission Required,2024-03-14,No issues
+INST0012,Land Documents,2024-08-02,Submitted,2024-09-13,No issues
+INST0012,Building Completion Certificate,2024-10-12,Under Verification,2024-11-07,Requires resubmission
+INST0012,Faculty Appointment Letters,2024-11-28,Submitted,2025-01-18,Requires resubmission
+INST0012,Lab Equipment List,2024-04-15,Submitted,,No issues
+INST0012,Library Holdings Report,2024-01-12,Under Verification,2024-01-28,No issues
+INST0012,Audited Financial Statements,2024-01-30,Under Verification,,No issues
+INST0012,NAAC/NBA Accreditation Certificate,2024-04-27,Under Verification,2024-06-10,No issues
+INST0012,Fire Safety NOC,2024-10-12,Resubmission Required,2024-10-22,Requires resubmission
+INST0012,Hostel Approval Letter,2024-08-18,Under Verification,2024-10-14,No issues
+INST0012,Anti-Ragging Policy Document,2024-08-13,Under Verification,,No issues
+INST0012,Grievance Redressal Policy,2024-04-23,Rejected,2024-06-07,No issues
+INST0012,UGC/AICTE Approval Letter,2024-09-05,Pending Review,2024-09-20,No issues
+INST0012,Minority Status Certificate,2024-06-02,Resubmission Required,2024-07-31,No issues
+INST0012,Annual Report,2024-05-22,Under Verification,2024-07-02,No issues
+INST0013,Affiliation Certificate,2024-08-26,Approved,2024-10-07,No issues
+INST0013,Land Documents,2024-06-06,Resubmission Required,2024-07-10,No issues
+INST0013,Building Completion Certificate,2024-12-01,Resubmission Required,,Requires resubmission
+INST0013,Faculty Appointment Letters,2024-06-11,Approved,,No issues
+INST0013,Lab Equipment List,2024-07-24,Submitted,2024-08-07,No issues
+INST0013,Library Holdings Report,2024-09-09,Resubmission Required,2024-10-19,Requires resubmission
+INST0013,Audited Financial Statements,2024-12-01,Pending Review,2025-01-26,No issues
+INST0013,NAAC/NBA Accreditation Certificate,2024-01-25,Rejected,2024-03-03,Requires resubmission
+INST0013,Fire Safety NOC,2024-01-25,Rejected,,No issues
+INST0013,Hostel Approval Letter,2024-10-14,Under Verification,,No issues
+INST0013,Anti-Ragging Policy Document,2024-11-29,Under Verification,2025-01-01,No issues
+INST0013,Grievance Redressal Policy,2024-06-08,Resubmission Required,,No issues
+INST0013,UGC/AICTE Approval Letter,2024-05-30,Pending Review,,No issues
+INST0013,Minority Status Certificate,2024-09-22,Resubmission Required,,No issues
+INST0013,Annual Report,2024-09-09,Submitted,2024-09-28,No issues
+INST0014,Affiliation Certificate,2024-04-08,Under Verification,,No issues
+INST0014,Land Documents,2024-09-19,Under Verification,2024-10-26,No issues
+INST0014,Building Completion Certificate,2024-02-09,Under Verification,2024-03-23,No issues
+INST0014,Faculty Appointment Letters,2024-11-03,Approved,2024-12-15,Requires resubmission
+INST0014,Lab Equipment List,2024-04-25,Pending Review,2024-06-03,No issues
+INST0014,Library Holdings Report,2024-01-14,Rejected,,No issues
+INST0014,Audited Financial Statements,2024-07-01,Rejected,2024-08-01,Requires resubmission
+INST0014,NAAC/NBA Accreditation Certificate,2024-03-19,Approved,2024-04-15,Requires resubmission
+INST0014,Fire Safety NOC,2024-03-05,Approved,2024-04-04,No issues
+INST0014,Hostel Approval Letter,2024-06-29,Under Verification,2024-08-17,No issues
+INST0014,Anti-Ragging Policy Document,2024-07-06,Under Verification,2024-07-31,No issues
+INST0014,Grievance Redressal Policy,2024-04-26,Approved,2024-05-04,No issues
+INST0014,UGC/AICTE Approval Letter,2024-09-08,Submitted,2024-10-17,No issues
+INST0014,Minority Status Certificate,2024-02-11,Submitted,2024-02-28,No issues
+INST0014,Annual Report,2024-01-17,Submitted,2024-03-02,No issues
+INST0015,Affiliation Certificate,2024-02-17,Approved,,No issues
+INST0015,Land Documents,2024-08-19,Approved,2024-09-03,No issues
+INST0015,Building Completion Certificate,2024-08-01,Submitted,2024-08-20,Requires resubmission
+INST0015,Faculty Appointment Letters,2024-12-09,Under Verification,2024-12-18,No issues
+INST0015,Lab Equipment List,2024-04-10,Submitted,,No issues
+INST0015,Library Holdings Report,2024-04-18,Submitted,2024-05-27,No issues
+INST0015,Audited Financial Statements,2024-10-03,Resubmission Required,2024-11-07,No issues
+INST0015,NAAC/NBA Accreditation Certificate,2024-07-29,Pending Review,2024-08-30,Requires resubmission
+INST0015,Fire Safety NOC,2024-09-17,Approved,2024-11-14,Requires resubmission
+INST0015,Hostel Approval Letter,2024-08-07,Submitted,2024-08-19,No issues
+INST0015,Anti-Ragging Policy Document,2024-02-18,Under Verification,,No issues
+INST0015,Grievance Redressal Policy,2024-06-17,Resubmission Required,2024-08-15,No issues
+INST0015,UGC/AICTE Approval Letter,2024-09-22,Pending Review,2024-10-08,No issues
+INST0015,Minority Status Certificate,2024-09-25,Under Verification,2024-10-30,Requires resubmission
+INST0015,Annual Report,2024-01-10,Approved,2024-02-23,No issues
+INST0016,Affiliation Certificate,2024-06-01,Under Verification,2024-06-19,No issues
+INST0016,Land Documents,2024-04-23,Under Verification,2024-05-27,Requires resubmission
+INST0016,Building Completion Certificate,2024-10-14,Rejected,2024-12-06,No issues
+INST0016,Faculty Appointment Letters,2024-02-01,Submitted,2024-03-15,No issues
+INST0016,Lab Equipment List,2024-01-18,Resubmission Required,2024-02-12,No issues
+INST0016,Library Holdings Report,2024-12-25,Under Verification,2025-01-21,Requires resubmission
+INST0016,Audited Financial Statements,2024-09-12,Submitted,2024-10-29,No issues
+INST0016,NAAC/NBA Accreditation Certificate,2024-10-11,Rejected,2024-10-17,No issues
+INST0016,Fire Safety NOC,2024-10-09,Pending Review,2024-10-28,Requires resubmission
+INST0016,Hostel Approval Letter,2024-02-13,Rejected,2024-03-31,No issues
+INST0016,Anti-Ragging Policy Document,2024-07-02,Pending Review,2024-08-29,Requires resubmission
+INST0016,Grievance Redressal Policy,2024-01-30,Submitted,2024-03-21,No issues
+INST0016,UGC/AICTE Approval Letter,2024-04-20,Approved,,Requires resubmission
+INST0016,Minority Status Certificate,2024-05-08,Submitted,2024-05-15,No issues
+INST0016,Annual Report,2024-08-11,Pending Review,2024-09-18,No issues
+INST0017,Affiliation Certificate,2024-10-28,Approved,2024-11-28,No issues
+INST0017,Land Documents,2024-01-13,Resubmission Required,2024-02-22,No issues
+INST0017,Building Completion Certificate,2024-11-09,Submitted,,Requires resubmission
+INST0017,Faculty Appointment Letters,2024-04-30,Pending Review,2024-05-24,No issues
+INST0017,Lab Equipment List,2024-08-10,Rejected,2024-09-02,Requires resubmission
+INST0017,Library Holdings Report,2024-04-20,Approved,2024-05-14,No issues
+INST0017,Audited Financial Statements,2024-08-14,Resubmission Required,,No issues
+INST0017,NAAC/NBA Accreditation Certificate,2024-12-24,Resubmission Required,,Requires resubmission
+INST0017,Fire Safety NOC,2024-07-06,Submitted,2024-07-30,No issues
+INST0017,Hostel Approval Letter,2024-01-04,Rejected,2024-01-11,No issues
+INST0017,Anti-Ragging Policy Document,2024-02-24,Approved,2024-03-23,No issues
+INST0017,Grievance Redressal Policy,2024-06-07,Pending Review,,No issues
+INST0017,UGC/AICTE Approval Letter,2024-07-29,Rejected,,No issues
+INST0017,Minority Status Certificate,2024-11-09,Under Verification,2024-12-14,No issues
+INST0017,Annual Report,2024-06-21,Submitted,,No issues
+INST0018,Affiliation Certificate,2024-05-25,Pending Review,2024-07-17,No issues
+INST0018,Land Documents,2024-10-29,Rejected,2024-12-26,Requires resubmission
+INST0018,Building Completion Certificate,2024-07-16,Pending Review,2024-09-06,No issues
+INST0018,Faculty Appointment Letters,2024-02-16,Submitted,2024-03-02,No issues
+INST0018,Lab Equipment List,2024-11-20,Rejected,,No issues
+INST0018,Library Holdings Report,2024-09-15,Submitted,,No issues
+INST0018,Audited Financial Statements,2024-04-27,Submitted,,No issues
+INST0018,NAAC/NBA Accreditation Certificate,2024-02-20,Pending Review,2024-04-06,No issues
+INST0018,Fire Safety NOC,2024-03-09,Under Verification,2024-04-19,No issues
+INST0018,Hostel Approval Letter,2024-03-14,Resubmission Required,2024-04-23,No issues
+INST0018,Anti-Ragging Policy Document,2024-05-05,Pending Review,2024-06-28,No issues
+INST0018,Grievance Redressal Policy,2024-11-08,Submitted,,Requires resubmission
+INST0018,UGC/AICTE Approval Letter,2024-11-11,Submitted,,No issues
+INST0018,Minority Status Certificate,2024-05-31,Resubmission Required,2024-06-25,No issues
+INST0018,Annual Report,2024-04-15,Under Verification,,No issues
+INST0019,Affiliation Certificate,2024-08-07,Resubmission Required,2024-08-21,No issues
+INST0019,Land Documents,2024-08-04,Submitted,2024-09-21,No issues
+INST0019,Building Completion Certificate,2024-07-02,Approved,,No issues
+INST0019,Faculty Appointment Letters,2024-01-21,Pending Review,2024-02-27,No issues
+INST0019,Lab Equipment List,2024-05-06,Pending Review,,No issues
+INST0019,Library Holdings Report,2024-05-22,Approved,2024-06-16,No issues
+INST0019,Audited Financial Statements,2024-05-21,Approved,2024-06-15,Requires resubmission
+INST0019,NAAC/NBA Accreditation Certificate,2024-03-27,Submitted,,No issues
+INST0019,Fire Safety NOC,2024-12-10,Submitted,2024-12-26,Requires resubmission
+INST0019,Hostel Approval Letter,2024-06-09,Under Verification,,No issues
+INST0019,Anti-Ragging Policy Document,2024-11-22,Submitted,2024-12-29,No issues
+INST0019,Grievance Redressal Policy,2024-03-01,Submitted,2024-04-17,No issues
+INST0019,UGC/AICTE Approval Letter,2024-06-25,Resubmission Required,2024-07-05,No issues
+INST0019,Minority Status Certificate,2024-03-05,Approved,2024-03-14,No issues
+INST0019,Annual Report,2024-02-26,Pending Review,2024-04-04,No issues
+INST0020,Affiliation Certificate,2024-03-26,Resubmission Required,,No issues
+INST0020,Land Documents,2024-05-17,Submitted,2024-07-11,No issues
+INST0020,Building Completion Certificate,2024-10-03,Under Verification,,No issues
+INST0020,Faculty Appointment Letters,2024-08-01,Rejected,,No issues
+INST0020,Lab Equipment List,2024-04-25,Rejected,2024-05-26,No issues
+INST0020,Library Holdings Report,2024-02-27,Approved,2024-04-20,Requires resubmission
+INST0020,Audited Financial Statements,2024-09-10,Submitted,2024-10-28,No issues
+INST0020,NAAC/NBA Accreditation Certificate,2024-08-14,Under Verification,,No issues
+INST0020,Fire Safety NOC,2024-06-26,Rejected,,No issues
+INST0020,Hostel Approval Letter,2024-09-24,Under Verification,2024-10-22,No issues
+INST0020,Anti-Ragging Policy Document,2024-06-12,Submitted,,No issues
+INST0020,Grievance Redressal Policy,2024-08-25,Under Verification,2024-10-10,No issues
+INST0020,UGC/AICTE Approval Letter,2024-09-24,Pending Review,,No issues
+INST0020,Minority Status Certificate,2024-10-09,Resubmission Required,,Requires resubmission
+INST0020,Annual Report,2024-05-08,Rejected,,No issues
+INST0021,Affiliation Certificate,2024-06-24,Under Verification,,No issues
+INST0021,Land Documents,2024-09-02,Under Verification,2024-09-15,No issues
+INST0021,Building Completion Certificate,2024-01-16,Rejected,2024-03-05,No issues
+INST0021,Faculty Appointment Letters,2024-09-25,Resubmission Required,2024-10-27,No issues
+INST0021,Lab Equipment List,2024-02-28,Pending Review,,No issues
+INST0021,Library Holdings Report,2024-05-10,Under Verification,2024-06-08,No issues
+INST0021,Audited Financial Statements,2024-05-12,Rejected,2024-06-13,No issues
+INST0021,NAAC/NBA Accreditation Certificate,2024-05-13,Submitted,2024-06-30,No issues
+INST0021,Fire Safety NOC,2024-12-29,Approved,2025-01-23,No issues
+INST0021,Hostel Approval Letter,2024-03-16,Rejected,2024-04-15,Requires resubmission
+INST0021,Anti-Ragging Policy Document,2024-08-05,Rejected,,No issues
+INST0021,Grievance Redressal Policy,2024-02-03,Approved,2024-03-25,No issues
+INST0021,UGC/AICTE Approval Letter,2024-10-05,Submitted,2024-10-31,No issues
+INST0021,Minority Status Certificate,2024-05-18,Pending Review,2024-06-18,Requires resubmission
+INST0021,Annual Report,2024-09-28,Pending Review,,No issues
+INST0022,Affiliation Certificate,2024-06-04,Submitted,2024-06-14,No issues
+INST0022,Land Documents,2024-01-01,Pending Review,2024-01-28,No issues
+INST0022,Building Completion Certificate,2024-10-29,Pending Review,2024-11-23,No issues
+INST0022,Faculty Appointment Letters,2024-10-28,Under Verification,2024-12-07,No issues
+INST0022,Lab Equipment List,2024-12-20,Approved,,No issues
+INST0022,Library Holdings Report,2024-05-13,Pending Review,2024-06-09,Requires resubmission
+INST0022,Audited Financial Statements,2024-02-15,Rejected,2024-03-26,No issues
+INST0022,NAAC/NBA Accreditation Certificate,2024-02-04,Pending Review,2024-02-22,No issues
+INST0022,Fire Safety NOC,2024-10-07,Approved,2024-10-25,No issues
+INST0022,Hostel Approval Letter,2024-05-29,Resubmission Required,2024-06-21,No issues
+INST0022,Anti-Ragging Policy Document,2024-10-01,Rejected,2024-10-25,No issues
+INST0022,Grievance Redressal Policy,2024-03-03,Submitted,2024-05-01,No issues
+INST0022,UGC/AICTE Approval Letter,2024-04-29,Submitted,2024-06-08,No issues
+INST0022,Minority Status Certificate,2024-11-15,Submitted,2025-01-10,No issues
+INST0022,Annual Report,2024-11-04,Pending Review,,No issues
+INST0023,Affiliation Certificate,2024-02-10,Under Verification,,No issues
+INST0023,Land Documents,2024-01-02,Resubmission Required,2024-02-21,No issues
+INST0023,Building Completion Certificate,2024-05-06,Rejected,2024-05-26,No issues
+INST0023,Faculty Appointment Letters,2024-06-06,Resubmission Required,2024-06-21,No issues
+INST0023,Lab Equipment List,2024-09-11,Under Verification,2024-11-02,No issues
+INST0023,Library Holdings Report,2024-06-20,Rejected,,No issues
+INST0023,Audited Financial Statements,2024-11-19,Submitted,2024-12-27,Requires resubmission
+INST0023,NAAC/NBA Accreditation Certificate,2024-12-08,Resubmission Required,2024-12-24,No issues
+INST0023,Fire Safety NOC,2024-02-16,Pending Review,,No issues
+INST0023,Hostel Approval Letter,2024-04-02,Rejected,,No issues
+INST0023,Anti-Ragging Policy Document,2024-10-02,Under Verification,2024-11-26,No issues
+INST0023,Grievance Redressal Policy,2024-12-13,Resubmission Required,,No issues
+INST0023,UGC/AICTE Approval Letter,2024-03-07,Approved,2024-03-13,No issues
+INST0023,Minority Status Certificate,2024-12-26,Resubmission Required,2025-01-22,Requires resubmission
+INST0023,Annual Report,2024-06-01,Rejected,,No issues
+INST0024,Affiliation Certificate,2024-08-05,Under Verification,2024-08-28,No issues
+INST0024,Land Documents,2024-04-02,Resubmission Required,2024-05-11,No issues
+INST0024,Building Completion Certificate,2024-08-24,Rejected,2024-10-16,No issues
+INST0024,Faculty Appointment Letters,2024-02-18,Resubmission Required,,No issues
+INST0024,Lab Equipment List,2024-12-18,Rejected,2025-01-12,No issues
+INST0024,Library Holdings Report,2024-11-13,Resubmission Required,2025-01-10,No issues
+INST0024,Audited Financial Statements,2024-12-09,Submitted,,No issues
+INST0024,NAAC/NBA Accreditation Certificate,2024-10-03,Submitted,2024-11-15,Requires resubmission
+INST0024,Fire Safety NOC,2024-07-10,Pending Review,2024-08-02,Requires resubmission
+INST0024,Hostel Approval Letter,2024-02-15,Under Verification,,No issues
+INST0024,Anti-Ragging Policy Document,2024-03-12,Rejected,2024-05-08,No issues
+INST0024,Grievance Redressal Policy,2024-08-27,Approved,,No issues
+INST0024,UGC/AICTE Approval Letter,2024-09-06,Pending Review,2024-10-05,Requires resubmission
+INST0024,Minority Status Certificate,2024-06-06,Submitted,,No issues
+INST0024,Annual Report,2024-12-03,Under Verification,,No issues
+INST0025,Affiliation Certificate,2024-05-06,Pending Review,2024-06-16,No issues
+INST0025,Land Documents,2024-03-24,Approved,2024-04-09,No issues
+INST0025,Building Completion Certificate,2024-02-10,Submitted,2024-03-14,No issues
+INST0025,Faculty Appointment Letters,2024-11-02,Resubmission Required,2024-11-16,No issues
+INST0025,Lab Equipment List,2024-04-27,Under Verification,,Requires resubmission
+INST0025,Library Holdings Report,2024-06-03,Resubmission Required,2024-07-06,No issues
+INST0025,Audited Financial Statements,2024-12-15,Submitted,,No issues
+INST0025,NAAC/NBA Accreditation Certificate,2024-09-24,Submitted,,Requires resubmission
+INST0025,Fire Safety NOC,2024-12-22,Submitted,,No issues
+INST0025,Hostel Approval Letter,2024-10-05,Under Verification,2024-11-16,No issues
+INST0025,Anti-Ragging Policy Document,2024-04-16,Rejected,2024-05-25,No issues
+INST0025,Grievance Redressal Policy,2024-05-01,Approved,2024-06-18,No issues
+INST0025,UGC/AICTE Approval Letter,2024-07-13,Submitted,2024-08-01,No issues
+INST0025,Minority Status Certificate,2024-12-25,Approved,2025-01-30,No issues
+INST0025,Annual Report,2024-04-27,Approved,2024-06-03,Requires resubmission
+INST0026,Affiliation Certificate,2024-01-07,Submitted,,No issues
+INST0026,Land Documents,2024-05-27,Under Verification,2024-06-10,No issues
+INST0026,Building Completion Certificate,2024-05-05,Resubmission Required,2024-06-27,No issues
+INST0026,Faculty Appointment Letters,2024-06-24,Under Verification,,No issues
+INST0026,Lab Equipment List,2024-01-31,Approved,2024-03-20,No issues
+INST0026,Library Holdings Report,2024-12-09,Rejected,2024-12-24,No issues
+INST0026,Audited Financial Statements,2024-06-03,Pending Review,,No issues
+INST0026,NAAC/NBA Accreditation Certificate,2024-08-21,Pending Review,2024-08-31,Requires resubmission
+INST0026,Fire Safety NOC,2024-09-01,Rejected,,No issues
+INST0026,Hostel Approval Letter,2024-02-06,Pending Review,2024-03-18,No issues
+INST0026,Anti-Ragging Policy Document,2024-07-14,Submitted,2024-07-27,Requires resubmission
+INST0026,Grievance Redressal Policy,2024-02-28,Submitted,2024-04-24,No issues
+INST0026,UGC/AICTE Approval Letter,2024-10-04,Submitted,2024-11-14,No issues
+INST0026,Minority Status Certificate,2024-06-10,Rejected,,No issues
+INST0026,Annual Report,2024-02-11,Pending Review,2024-03-31,Requires resubmission
+INST0027,Affiliation Certificate,2024-12-06,Rejected,2025-01-23,No issues
+INST0027,Land Documents,2024-12-24,Under Verification,2024-12-29,No issues
+INST0027,Building Completion Certificate,2024-05-04,Approved,2024-06-24,No issues
+INST0027,Faculty Appointment Letters,2024-09-29,Resubmission Required,2024-10-21,No issues
+INST0027,Lab Equipment List,2024-09-06,Rejected,2024-10-19,Requires resubmission
+INST0027,Library Holdings Report,2024-01-05,Resubmission Required,2024-02-14,No issues
+INST0027,Audited Financial Statements,2024-03-04,Pending Review,2024-04-11,No issues
+INST0027,NAAC/NBA Accreditation Certificate,2024-02-16,Resubmission Required,2024-03-12,No issues
+INST0027,Fire Safety NOC,2024-01-05,Submitted,2024-01-29,No issues
+INST0027,Hostel Approval Letter,2024-01-12,Pending Review,2024-03-07,No issues
+INST0027,Anti-Ragging Policy Document,2024-04-17,Resubmission Required,2024-05-23,No issues
+INST0027,Grievance Redressal Policy,2024-09-06,Submitted,2024-09-21,No issues
+INST0027,UGC/AICTE Approval Letter,2024-07-21,Approved,2024-09-14,No issues
+INST0027,Minority Status Certificate,2024-08-06,Under Verification,2024-09-30,No issues
+INST0027,Annual Report,2024-06-11,Submitted,,Requires resubmission
+INST0028,Affiliation Certificate,2024-12-02,Pending Review,2025-01-08,No issues
+INST0028,Land Documents,2024-11-18,Resubmission Required,2024-12-05,No issues
+INST0028,Building Completion Certificate,2024-07-26,Rejected,2024-08-21,Requires resubmission
+INST0028,Faculty Appointment Letters,2024-11-18,Resubmission Required,2025-01-03,No issues
+INST0028,Lab Equipment List,2024-07-22,Pending Review,2024-08-19,No issues
+INST0028,Library Holdings Report,2024-02-26,Pending Review,2024-04-05,No issues
+INST0028,Audited Financial Statements,2024-10-08,Resubmission Required,2024-10-19,Requires resubmission
+INST0028,NAAC/NBA Accreditation Certificate,2024-03-05,Submitted,2024-04-15,Requires resubmission
+INST0028,Fire Safety NOC,2024-05-20,Under Verification,2024-05-29,No issues
+INST0028,Hostel Approval Letter,2024-05-06,Approved,2024-06-14,Requires resubmission
+INST0028,Anti-Ragging Policy Document,2024-01-23,Resubmission Required,2024-03-13,No issues
+INST0028,Grievance Redressal Policy,2024-12-23,Pending Review,2025-01-04,No issues
+INST0028,UGC/AICTE Approval Letter,2024-06-21,Rejected,2024-08-09,Requires resubmission
+INST0028,Minority Status Certificate,2024-12-23,Submitted,,No issues
+INST0028,Annual Report,2024-08-21,Resubmission Required,,Requires resubmission
+INST0029,Affiliation Certificate,2024-01-13,Under Verification,2024-02-17,No issues
+INST0029,Land Documents,2024-08-02,Pending Review,2024-09-30,Requires resubmission
+INST0029,Building Completion Certificate,2024-08-18,Submitted,2024-08-23,No issues
+INST0029,Faculty Appointment Letters,2024-09-25,Pending Review,2024-11-21,No issues
+INST0029,Lab Equipment List,2024-08-01,Resubmission Required,,No issues
+INST0029,Library Holdings Report,2024-02-23,Approved,,No issues
+INST0029,Audited Financial Statements,2024-02-22,Resubmission Required,2024-03-19,No issues
+INST0029,NAAC/NBA Accreditation Certificate,2024-07-23,Approved,2024-08-04,No issues
+INST0029,Fire Safety NOC,2024-10-16,Approved,,No issues
+INST0029,Hostel Approval Letter,2024-12-26,Submitted,2025-01-14,Requires resubmission
+INST0029,Anti-Ragging Policy Document,2024-12-14,Resubmission Required,,No issues
+INST0029,Grievance Redressal Policy,2024-12-08,Submitted,2024-12-20,No issues
+INST0029,UGC/AICTE Approval Letter,2024-11-15,Submitted,2024-11-30,No issues
+INST0029,Minority Status Certificate,2024-05-26,Under Verification,2024-07-03,No issues
+INST0029,Annual Report,2024-12-03,Pending Review,2024-12-20,No issues
+INST0030,Affiliation Certificate,2024-04-21,Rejected,2024-06-15,Requires resubmission
+INST0030,Land Documents,2024-08-05,Submitted,2024-09-05,No issues
+INST0030,Building Completion Certificate,2024-06-23,Rejected,,No issues
+INST0030,Faculty Appointment Letters,2024-04-10,Pending Review,2024-05-28,No issues
+INST0030,Lab Equipment List,2024-10-07,Rejected,,No issues
+INST0030,Library Holdings Report,2024-07-29,Submitted,2024-09-13,No issues
+INST0030,Audited Financial Statements,2024-10-30,Pending Review,2024-12-14,No issues
+INST0030,NAAC/NBA Accreditation Certificate,2024-05-25,Under Verification,2024-07-03,Requires resubmission
+INST0030,Fire Safety NOC,2024-01-13,Under Verification,2024-01-30,No issues
+INST0030,Hostel Approval Letter,2024-01-16,Pending Review,2024-02-27,No issues
+INST0030,Anti-Ragging Policy Document,2024-04-09,Rejected,2024-05-28,No issues
+INST0030,Grievance Redressal Policy,2024-08-03,Approved,2024-09-12,No issues
+INST0030,UGC/AICTE Approval Letter,2024-11-21,Under Verification,2024-12-16,No issues
+INST0030,Minority Status Certificate,2024-03-05,Pending Review,2024-04-21,No issues
+INST0030,Annual Report,2024-02-18,Approved,,No issues
+INST0031,Affiliation Certificate,2024-10-29,Rejected,2024-12-18,No issues
+INST0031,Land Documents,2024-10-06,Under Verification,2024-10-27,No issues
+INST0031,Building Completion Certificate,2024-06-11,Resubmission Required,2024-08-01,No issues
+INST0031,Faculty Appointment Letters,2024-06-30,Rejected,,No issues
+INST0031,Lab Equipment List,2024-08-15,Approved,,No issues
+INST0031,Library Holdings Report,2024-12-05,Submitted,2024-12-25,No issues
+INST0031,Audited Financial Statements,2024-07-04,Rejected,2024-08-31,Requires resubmission
+INST0031,NAAC/NBA Accreditation Certificate,2024-06-23,Rejected,2024-07-31,No issues
+INST0031,Fire Safety NOC,2024-08-11,Submitted,,No issues
+INST0031,Hostel Approval Letter,2024-01-07,Pending Review,2024-01-23,No issues
+INST0031,Anti-Ragging Policy Document,2024-05-14,Submitted,2024-07-08,No issues
+INST0031,Grievance Redressal Policy,2024-09-20,Rejected,2024-10-19,No issues
+INST0031,UGC/AICTE Approval Letter,2024-05-11,Submitted,2024-06-13,No issues
+INST0031,Minority Status Certificate,2024-08-13,Under Verification,2024-09-01,No issues
+INST0031,Annual Report,2024-08-05,Submitted,2024-09-18,No issues
+INST0032,Affiliation Certificate,2024-11-07,Pending Review,2024-12-31,No issues
+INST0032,Land Documents,2024-01-28,Pending Review,2024-02-18,No issues
+INST0032,Building Completion Certificate,2024-07-17,Approved,,No issues
+INST0032,Faculty Appointment Letters,2024-10-27,Rejected,,No issues
+INST0032,Lab Equipment List,2024-12-25,Under Verification,2025-01-29,No issues
+INST0032,Library Holdings Report,2024-11-16,Resubmission Required,2025-01-11,No issues
+INST0032,Audited Financial Statements,2024-07-06,Submitted,2024-08-10,No issues
+INST0032,NAAC/NBA Accreditation Certificate,2024-10-08,Rejected,,No issues
+INST0032,Fire Safety NOC,2024-12-26,Submitted,2025-02-22,No issues
+INST0032,Hostel Approval Letter,2024-08-13,Rejected,,No issues
+INST0032,Anti-Ragging Policy Document,2024-02-15,Resubmission Required,,No issues
+INST0032,Grievance Redressal Policy,2024-07-28,Rejected,2024-09-16,No issues
+INST0032,UGC/AICTE Approval Letter,2024-01-03,Rejected,,No issues
+INST0032,Minority Status Certificate,2024-08-22,Pending Review,2024-09-12,No issues
+INST0032,Annual Report,2024-01-11,Resubmission Required,2024-02-28,Requires resubmission
+INST0033,Affiliation Certificate,2024-03-08,Pending Review,2024-04-29,No issues
+INST0033,Land Documents,2024-11-27,Submitted,,No issues
+INST0033,Building Completion Certificate,2024-11-06,Approved,,No issues
+INST0033,Faculty Appointment Letters,2024-09-16,Pending Review,2024-10-19,No issues
+INST0033,Lab Equipment List,2024-09-29,Approved,2024-11-25,No issues
+INST0033,Library Holdings Report,2024-01-08,Resubmission Required,,No issues
+INST0033,Audited Financial Statements,2024-04-03,Submitted,2024-05-16,Requires resubmission
+INST0033,NAAC/NBA Accreditation Certificate,2024-03-28,Resubmission Required,2024-04-30,No issues
+INST0033,Fire Safety NOC,2024-03-14,Under Verification,2024-04-15,No issues
+INST0033,Hostel Approval Letter,2024-06-19,Approved,,No issues
+INST0033,Anti-Ragging Policy Document,2024-11-17,Pending Review,2025-01-08,No issues
+INST0033,Grievance Redressal Policy,2024-06-03,Pending Review,,No issues
+INST0033,UGC/AICTE Approval Letter,2024-06-21,Submitted,,Requires resubmission
+INST0033,Minority Status Certificate,2024-09-03,Submitted,2024-10-28,Requires resubmission
+INST0033,Annual Report,2024-04-02,Under Verification,2024-04-09,Requires resubmission
+INST0034,Affiliation Certificate,2024-04-03,Pending Review,2024-05-26,No issues
+INST0034,Land Documents,2024-01-17,Rejected,2024-03-13,No issues
+INST0034,Building Completion Certificate,2024-03-31,Approved,2024-04-05,No issues
+INST0034,Faculty Appointment Letters,2024-06-02,Approved,2024-07-28,No issues
+INST0034,Lab Equipment List,2024-02-10,Approved,,No issues
+INST0034,Library Holdings Report,2024-10-04,Submitted,2024-11-22,No issues
+INST0034,Audited Financial Statements,2024-07-15,Rejected,2024-09-08,No issues
+INST0034,NAAC/NBA Accreditation Certificate,2024-10-08,Under Verification,2024-11-26,No issues
+INST0034,Fire Safety NOC,2024-11-22,Rejected,2024-12-01,No issues
+INST0034,Hostel Approval Letter,2024-10-05,Approved,2024-10-24,No issues
+INST0034,Anti-Ragging Policy Document,2024-08-08,Pending Review,,No issues
+INST0034,Grievance Redressal Policy,2024-02-15,Submitted,,No issues
+INST0034,UGC/AICTE Approval Letter,2024-09-27,Pending Review,2024-10-02,Requires resubmission
+INST0034,Minority Status Certificate,2024-10-09,Approved,2024-11-18,No issues
+INST0034,Annual Report,2024-01-24,Approved,2024-01-31,No issues
+INST0035,Affiliation Certificate,2024-06-29,Rejected,,Requires resubmission
+INST0035,Land Documents,2024-09-10,Submitted,2024-10-25,No issues
+INST0035,Building Completion Certificate,2024-07-06,Submitted,2024-08-16,No issues
+INST0035,Faculty Appointment Letters,2024-04-12,Pending Review,2024-05-06,No issues
+INST0035,Lab Equipment List,2024-12-07,Under Verification,2025-01-08,No issues
+INST0035,Library Holdings Report,2024-08-26,Approved,2024-09-12,No issues
+INST0035,Audited Financial Statements,2024-07-08,Pending Review,2024-08-29,No issues
+INST0035,NAAC/NBA Accreditation Certificate,2024-07-03,Resubmission Required,2024-08-23,No issues
+INST0035,Fire Safety NOC,2024-01-16,Resubmission Required,2024-02-10,No issues
+INST0035,Hostel Approval Letter,2024-08-28,Approved,2024-10-26,No issues
+INST0035,Anti-Ragging Policy Document,2024-06-10,Submitted,2024-06-23,No issues
+INST0035,Grievance Redressal Policy,2024-01-10,Under Verification,2024-01-31,No issues
+INST0035,UGC/AICTE Approval Letter,2024-04-20,Rejected,2024-05-15,Requires resubmission
+INST0035,Minority Status Certificate,2024-11-16,Under Verification,2025-01-10,No issues
+INST0035,Annual Report,2024-03-28,Pending Review,,No issues
+INST0036,Affiliation Certificate,2024-06-15,Approved,2024-07-06,No issues
+INST0036,Land Documents,2024-03-13,Under Verification,2024-03-23,No issues
+INST0036,Building Completion Certificate,2024-01-03,Submitted,,No issues
+INST0036,Faculty Appointment Letters,2024-06-23,Submitted,2024-06-28,No issues
+INST0036,Lab Equipment List,2024-09-27,Under Verification,2024-11-02,No issues
+INST0036,Library Holdings Report,2024-12-04,Resubmission Required,2025-01-12,No issues
+INST0036,Audited Financial Statements,2024-09-26,Under Verification,2024-11-24,No issues
+INST0036,NAAC/NBA Accreditation Certificate,2024-12-04,Submitted,2025-01-10,No issues
+INST0036,Fire Safety NOC,2024-07-11,Resubmission Required,2024-07-31,Requires resubmission
+INST0036,Hostel Approval Letter,2024-08-27,Pending Review,2024-10-05,No issues
+INST0036,Anti-Ragging Policy Document,2024-02-12,Under Verification,2024-03-07,No issues
+INST0036,Grievance Redressal Policy,2024-01-02,Submitted,2024-02-26,No issues
+INST0036,UGC/AICTE Approval Letter,2024-01-07,Pending Review,2024-03-06,No issues
+INST0036,Minority Status Certificate,2024-03-23,Under Verification,2024-05-18,Requires resubmission
+INST0036,Annual Report,2024-01-12,Pending Review,,Requires resubmission
+INST0037,Affiliation Certificate,2024-05-19,Rejected,2024-06-25,No issues
+INST0037,Land Documents,2024-11-29,Resubmission Required,2025-01-05,Requires resubmission
+INST0037,Building Completion Certificate,2024-01-19,Resubmission Required,2024-01-25,No issues
+INST0037,Faculty Appointment Letters,2024-10-15,Resubmission Required,2024-12-12,No issues
+INST0037,Lab Equipment List,2024-05-07,Rejected,2024-05-31,No issues
+INST0037,Library Holdings Report,2024-11-14,Approved,2024-11-26,No issues
+INST0037,Audited Financial Statements,2024-07-20,Resubmission Required,,No issues
+INST0037,NAAC/NBA Accreditation Certificate,2024-11-13,Approved,2024-12-05,No issues
+INST0037,Fire Safety NOC,2024-08-06,Pending Review,2024-08-17,No issues
+INST0037,Hostel Approval Letter,2024-04-07,Approved,2024-04-27,No issues
+INST0037,Anti-Ragging Policy Document,2024-03-14,Pending Review,2024-04-13,No issues
+INST0037,Grievance Redressal Policy,2024-08-06,Resubmission Required,,Requires resubmission
+INST0037,UGC/AICTE Approval Letter,2024-02-10,Under Verification,,No issues
+INST0037,Minority Status Certificate,2024-11-17,Approved,,No issues
+INST0037,Annual Report,2024-05-13,Approved,,No issues
+INST0038,Affiliation Certificate,2024-12-17,Pending Review,2025-01-31,No issues
+INST0038,Land Documents,2024-09-14,Pending Review,2024-09-19,Requires resubmission
+INST0038,Building Completion Certificate,2024-09-22,Pending Review,2024-10-18,No issues
+INST0038,Faculty Appointment Letters,2024-09-04,Resubmission Required,2024-10-12,No issues
+INST0038,Lab Equipment List,2024-10-10,Under Verification,2024-11-28,No issues
+INST0038,Library Holdings Report,2024-05-16,Approved,2024-05-21,No issues
+INST0038,Audited Financial Statements,2024-08-24,Resubmission Required,2024-09-29,No issues
+INST0038,NAAC/NBA Accreditation Certificate,2024-05-24,Resubmission Required,2024-06-24,No issues
+INST0038,Fire Safety NOC,2024-08-31,Under Verification,2024-09-29,No issues
+INST0038,Hostel Approval Letter,2024-05-11,Pending Review,2024-05-24,Requires resubmission
+INST0038,Anti-Ragging Policy Document,2024-09-04,Pending Review,,No issues
+INST0038,Grievance Redressal Policy,2024-06-18,Submitted,2024-08-06,No issues
+INST0038,UGC/AICTE Approval Letter,2024-04-20,Submitted,2024-06-10,No issues
+INST0038,Minority Status Certificate,2024-03-09,Approved,,Requires resubmission
+INST0038,Annual Report,2024-03-01,Pending Review,2024-04-07,No issues
+INST0039,Affiliation Certificate,2024-04-03,Approved,2024-04-17,No issues
+INST0039,Land Documents,2024-10-01,Resubmission Required,2024-10-18,No issues
+INST0039,Building Completion Certificate,2024-12-23,Resubmission Required,2025-01-23,No issues
+INST0039,Faculty Appointment Letters,2024-07-27,Pending Review,2024-08-06,No issues
+INST0039,Lab Equipment List,2024-10-10,Submitted,2024-11-20,Requires resubmission
+INST0039,Library Holdings Report,2024-07-05,Pending Review,2024-08-21,No issues
+INST0039,Audited Financial Statements,2024-06-16,Rejected,2024-08-02,No issues
+INST0039,NAAC/NBA Accreditation Certificate,2024-01-18,Pending Review,2024-02-13,No issues
+INST0039,Fire Safety NOC,2024-07-23,Rejected,2024-08-03,No issues
+INST0039,Hostel Approval Letter,2024-03-28,Submitted,2024-04-16,No issues
+INST0039,Anti-Ragging Policy Document,2024-08-29,Resubmission Required,2024-10-10,Requires resubmission
+INST0039,Grievance Redressal Policy,2024-05-12,Rejected,2024-06-13,No issues
+INST0039,UGC/AICTE Approval Letter,2024-04-18,Pending Review,2024-05-11,No issues
+INST0039,Minority Status Certificate,2024-05-08,Approved,2024-06-08,No issues
+INST0039,Annual Report,2024-10-03,Submitted,2024-11-28,No issues
+INST0040,Affiliation Certificate,2024-10-28,Rejected,2024-12-03,No issues
+INST0040,Land Documents,2024-06-25,Submitted,2024-08-07,No issues
+INST0040,Building Completion Certificate,2024-11-12,Rejected,2025-01-06,No issues
+INST0040,Faculty Appointment Letters,2024-05-29,Approved,2024-06-07,No issues
+INST0040,Lab Equipment List,2024-03-16,Resubmission Required,2024-03-23,No issues
+INST0040,Library Holdings Report,2024-08-01,Rejected,,No issues
+INST0040,Audited Financial Statements,2024-06-08,Rejected,2024-07-29,Requires resubmission
+INST0040,NAAC/NBA Accreditation Certificate,2024-04-13,Resubmission Required,2024-05-24,No issues
+INST0040,Fire Safety NOC,2024-04-03,Submitted,,No issues
+INST0040,Hostel Approval Letter,2024-05-05,Approved,,No issues
+INST0040,Anti-Ragging Policy Document,2024-05-01,Under Verification,2024-06-25,Requires resubmission
+INST0040,Grievance Redressal Policy,2024-08-21,Resubmission Required,2024-09-08,No issues
+INST0040,UGC/AICTE Approval Letter,2024-04-27,Under Verification,,No issues
+INST0040,Minority Status Certificate,2024-12-28,Submitted,2025-02-17,No issues
+INST0040,Annual Report,2024-01-19,Approved,2024-03-03,Requires resubmission
+INST0041,Affiliation Certificate,2024-12-19,Submitted,2025-02-15,No issues
+INST0041,Land Documents,2024-08-26,Submitted,,No issues
+INST0041,Building Completion Certificate,2024-11-12,Approved,2024-12-10,No issues
+INST0041,Faculty Appointment Letters,2024-09-25,Pending Review,2024-11-17,No issues
+INST0041,Lab Equipment List,2024-10-31,Submitted,2024-11-05,No issues
+INST0041,Library Holdings Report,2024-06-19,Rejected,,No issues
+INST0041,Audited Financial Statements,2024-01-29,Approved,2024-03-05,No issues
+INST0041,NAAC/NBA Accreditation Certificate,2024-01-25,Submitted,2024-02-07,No issues
+INST0041,Fire Safety NOC,2024-03-26,Under Verification,2024-05-20,No issues
+INST0041,Hostel Approval Letter,2024-08-20,Pending Review,2024-09-22,No issues
+INST0041,Anti-Ragging Policy Document,2024-09-27,Resubmission Required,2024-11-23,No issues
+INST0041,Grievance Redressal Policy,2024-08-19,Approved,,Requires resubmission
+INST0041,UGC/AICTE Approval Letter,2024-01-22,Submitted,2024-03-13,No issues
+INST0041,Minority Status Certificate,2024-11-30,Submitted,,No issues
+INST0041,Annual Report,2024-03-22,Resubmission Required,2024-05-10,No issues
+INST0042,Affiliation Certificate,2024-08-08,Pending Review,2024-09-10,No issues
+INST0042,Land Documents,2024-06-30,Pending Review,2024-08-13,No issues
+INST0042,Building Completion Certificate,2024-05-11,Pending Review,2024-07-06,No issues
+INST0042,Faculty Appointment Letters,2024-04-16,Pending Review,2024-05-20,No issues
+INST0042,Lab Equipment List,2024-09-12,Under Verification,2024-10-14,Requires resubmission
+INST0042,Library Holdings Report,2024-07-25,Under Verification,,No issues
+INST0042,Audited Financial Statements,2024-09-06,Rejected,2024-10-28,No issues
+INST0042,NAAC/NBA Accreditation Certificate,2024-11-09,Rejected,2024-12-18,No issues
+INST0042,Fire Safety NOC,2024-02-13,Under Verification,2024-02-24,Requires resubmission
+INST0042,Hostel Approval Letter,2024-08-07,Pending Review,2024-08-28,No issues
+INST0042,Anti-Ragging Policy Document,2024-12-11,Rejected,2025-01-21,No issues
+INST0042,Grievance Redressal Policy,2024-11-27,Pending Review,2024-12-14,No issues
+INST0042,UGC/AICTE Approval Letter,2024-01-08,Rejected,2024-02-21,No issues
+INST0042,Minority Status Certificate,2024-04-03,Under Verification,2024-04-17,No issues
+INST0042,Annual Report,2024-12-01,Approved,,Requires resubmission
+INST0043,Affiliation Certificate,2024-12-11,Submitted,2025-01-16,No issues
+INST0043,Land Documents,2024-10-20,Resubmission Required,2024-10-27,No issues
+INST0043,Building Completion Certificate,2024-03-01,Under Verification,2024-04-19,No issues
+INST0043,Faculty Appointment Letters,2024-04-19,Under Verification,,No issues
+INST0043,Lab Equipment List,2024-03-14,Under Verification,2024-04-02,No issues
+INST0043,Library Holdings Report,2024-11-21,Under Verification,2025-01-01,No issues
+INST0043,Audited Financial Statements,2024-01-28,Rejected,,No issues
+INST0043,NAAC/NBA Accreditation Certificate,2024-03-10,Pending Review,2024-04-15,No issues
+INST0043,Fire Safety NOC,2024-11-11,Approved,,No issues
+INST0043,Hostel Approval Letter,2024-08-04,Rejected,2024-09-17,No issues
+INST0043,Anti-Ragging Policy Document,2024-03-17,Pending Review,2024-03-23,No issues
+INST0043,Grievance Redressal Policy,2024-09-12,Under Verification,2024-10-13,No issues
+INST0043,UGC/AICTE Approval Letter,2024-10-13,Pending Review,2024-10-27,No issues
+INST0043,Minority Status Certificate,2024-06-11,Rejected,2024-07-01,No issues
+INST0043,Annual Report,2024-10-17,Pending Review,,No issues
+INST0044,Affiliation Certificate,2024-10-30,Resubmission Required,2024-11-25,Requires resubmission
+INST0044,Land Documents,2024-04-23,Pending Review,2024-06-02,Requires resubmission
+INST0044,Building Completion Certificate,2024-01-03,Rejected,2024-01-28,No issues
+INST0044,Faculty Appointment Letters,2024-01-25,Rejected,,No issues
+INST0044,Lab Equipment List,2024-06-19,Submitted,2024-08-05,No issues
+INST0044,Library Holdings Report,2024-07-29,Resubmission Required,2024-08-13,No issues
+INST0044,Audited Financial Statements,2024-01-28,Pending Review,2024-02-06,No issues
+INST0044,NAAC/NBA Accreditation Certificate,2024-02-19,Approved,2024-04-12,No issues
+INST0044,Fire Safety NOC,2024-01-14,Pending Review,,No issues
+INST0044,Hostel Approval Letter,2024-06-03,Pending Review,2024-06-25,Requires resubmission
+INST0044,Anti-Ragging Policy Document,2024-05-12,Pending Review,,No issues
+INST0044,Grievance Redressal Policy,2024-06-30,Pending Review,,No issues
+INST0044,UGC/AICTE Approval Letter,2024-11-22,Under Verification,2024-12-11,Requires resubmission
+INST0044,Minority Status Certificate,2024-08-29,Resubmission Required,2024-10-01,Requires resubmission
+INST0044,Annual Report,2024-04-21,Pending Review,,No issues
+INST0045,Affiliation Certificate,2024-09-24,Resubmission Required,2024-10-18,No issues
+INST0045,Land Documents,2024-06-04,Rejected,2024-07-08,Requires resubmission
+INST0045,Building Completion Certificate,2024-10-19,Under Verification,2024-10-25,Requires resubmission
+INST0045,Faculty Appointment Letters,2024-03-15,Pending Review,2024-04-28,Requires resubmission
+INST0045,Lab Equipment List,2024-01-08,Approved,,Requires resubmission
+INST0045,Library Holdings Report,2024-05-07,Resubmission Required,2024-07-05,No issues
+INST0045,Audited Financial Statements,2024-01-07,Pending Review,2024-02-27,No issues
+INST0045,NAAC/NBA Accreditation Certificate,2024-03-28,Pending Review,2024-04-10,No issues
+INST0045,Fire Safety NOC,2024-10-19,Submitted,2024-12-09,No issues
+INST0045,Hostel Approval Letter,2024-04-04,Under Verification,2024-05-24,No issues
+INST0045,Anti-Ragging Policy Document,2024-11-04,Submitted,2024-12-27,No issues
+INST0045,Grievance Redressal Policy,2024-12-15,Pending Review,2025-02-03,No issues
+INST0045,UGC/AICTE Approval Letter,2024-03-11,Approved,,No issues
+INST0045,Minority Status Certificate,2024-02-19,Approved,,Requires resubmission
+INST0045,Annual Report,2024-09-27,Pending Review,,No issues
+INST0046,Affiliation Certificate,2024-10-22,Under Verification,,No issues
+INST0046,Land Documents,2024-12-25,Rejected,,No issues
+INST0046,Building Completion Certificate,2024-02-29,Submitted,2024-04-01,No issues
+INST0046,Faculty Appointment Letters,2024-01-13,Rejected,,Requires resubmission
+INST0046,Lab Equipment List,2024-01-04,Resubmission Required,,No issues
+INST0046,Library Holdings Report,2024-10-04,Pending Review,2024-12-02,No issues
+INST0046,Audited Financial Statements,2024-04-05,Resubmission Required,,No issues
+INST0046,NAAC/NBA Accreditation Certificate,2024-05-07,Pending Review,,Requires resubmission
+INST0046,Fire Safety NOC,2024-11-11,Submitted,2024-12-02,No issues
+INST0046,Hostel Approval Letter,2024-11-08,Approved,2025-01-04,No issues
+INST0046,Anti-Ragging Policy Document,2024-03-29,Under Verification,2024-05-23,No issues
+INST0046,Grievance Redressal Policy,2024-04-15,Rejected,2024-06-13,No issues
+INST0046,UGC/AICTE Approval Letter,2024-02-09,Rejected,2024-03-11,No issues
+INST0046,Minority Status Certificate,2024-07-26,Under Verification,2024-08-11,No issues
+INST0046,Annual Report,2024-11-22,Approved,,Requires resubmission
+INST0047,Affiliation Certificate,2024-10-21,Resubmission Required,2024-11-19,No issues
+INST0047,Land Documents,2024-12-30,Resubmission Required,2025-02-09,No issues
+INST0047,Building Completion Certificate,2024-07-06,Resubmission Required,2024-08-10,No issues
+INST0047,Faculty Appointment Letters,2024-02-08,Pending Review,2024-02-25,Requires resubmission
+INST0047,Lab Equipment List,2024-04-29,Resubmission Required,,No issues
+INST0047,Library Holdings Report,2024-05-10,Approved,,No issues
+INST0047,Audited Financial Statements,2024-04-05,Resubmission Required,2024-04-17,Requires resubmission
+INST0047,NAAC/NBA Accreditation Certificate,2024-07-24,Approved,,No issues
+INST0047,Fire Safety NOC,2024-07-05,Rejected,2024-08-09,No issues
+INST0047,Hostel Approval Letter,2024-07-08,Resubmission Required,2024-08-22,No issues
+INST0047,Anti-Ragging Policy Document,2024-03-24,Resubmission Required,,No issues
+INST0047,Grievance Redressal Policy,2024-02-14,Submitted,2024-04-08,No issues
+INST0047,UGC/AICTE Approval Letter,2024-07-23,Under Verification,,No issues
+INST0047,Minority Status Certificate,2024-09-29,Approved,,No issues
+INST0047,Annual Report,2024-10-05,Pending Review,,No issues
+INST0048,Affiliation Certificate,2024-07-05,Submitted,2024-08-15,No issues
+INST0048,Land Documents,2024-07-07,Approved,,No issues
+INST0048,Building Completion Certificate,2024-10-12,Approved,2024-11-17,No issues
+INST0048,Faculty Appointment Letters,2024-04-03,Rejected,2024-05-20,No issues
+INST0048,Lab Equipment List,2024-04-21,Pending Review,2024-06-04,No issues
+INST0048,Library Holdings Report,2024-07-19,Rejected,2024-09-05,Requires resubmission
+INST0048,Audited Financial Statements,2024-06-28,Submitted,,No issues
+INST0048,NAAC/NBA Accreditation Certificate,2024-06-30,Pending Review,2024-08-17,No issues
+INST0048,Fire Safety NOC,2024-07-26,Under Verification,,No issues
+INST0048,Hostel Approval Letter,2024-03-12,Submitted,2024-03-28,No issues
+INST0048,Anti-Ragging Policy Document,2024-02-11,Pending Review,2024-02-26,No issues
+INST0048,Grievance Redressal Policy,2024-08-08,Resubmission Required,2024-09-21,No issues
+INST0048,UGC/AICTE Approval Letter,2024-04-11,Pending Review,,No issues
+INST0048,Minority Status Certificate,2024-08-20,Pending Review,,No issues
+INST0048,Annual Report,2024-10-31,Pending Review,2024-11-06,No issues
+INST0049,Affiliation Certificate,2024-09-29,Under Verification,2024-11-10,No issues
+INST0049,Land Documents,2024-04-28,Under Verification,2024-06-23,No issues
+INST0049,Building Completion Certificate,2024-06-25,Approved,,No issues
+INST0049,Faculty Appointment Letters,2024-02-27,Under Verification,2024-04-12,No issues
+INST0049,Lab Equipment List,2024-03-23,Resubmission Required,2024-05-01,Requires resubmission
+INST0049,Library Holdings Report,2024-10-10,Approved,,No issues
+INST0049,Audited Financial Statements,2024-04-06,Approved,2024-04-18,No issues
+INST0049,NAAC/NBA Accreditation Certificate,2024-05-16,Under Verification,,No issues
+INST0049,Fire Safety NOC,2024-05-21,Pending Review,2024-06-28,No issues
+INST0049,Hostel Approval Letter,2024-04-27,Under Verification,2024-05-27,No issues
+INST0049,Anti-Ragging Policy Document,2024-01-10,Rejected,,Requires resubmission
+INST0049,Grievance Redressal Policy,2024-10-09,Pending Review,,No issues
+INST0049,UGC/AICTE Approval Letter,2024-06-29,Approved,,No issues
+INST0049,Minority Status Certificate,2024-12-05,Submitted,2024-12-13,No issues
+INST0049,Annual Report,2024-03-06,Approved,,No issues
+INST0050,Affiliation Certificate,2024-12-05,Rejected,2024-12-31,No issues
+INST0050,Land Documents,2024-10-20,Under Verification,2024-12-09,No issues
+INST0050,Building Completion Certificate,2024-01-25,Submitted,,No issues
+INST0050,Faculty Appointment Letters,2024-03-10,Under Verification,2024-05-01,No issues
+INST0050,Lab Equipment List,2024-03-31,Pending Review,2024-05-02,No issues
+INST0050,Library Holdings Report,2024-05-30,Approved,2024-07-13,No issues
+INST0050,Audited Financial Statements,2024-06-28,Pending Review,,No issues
+INST0050,NAAC/NBA Accreditation Certificate,2024-01-05,Rejected,,No issues
+INST0050,Fire Safety NOC,2024-02-25,Resubmission Required,,No issues
+INST0050,Hostel Approval Letter,2024-03-13,Submitted,2024-03-19,No issues
+INST0050,Anti-Ragging Policy Document,2024-11-02,Under Verification,2024-12-04,Requires resubmission
+INST0050,Grievance Redressal Policy,2024-03-30,Rejected,2024-04-11,No issues
+INST0050,UGC/AICTE Approval Letter,2024-08-07,Approved,2024-08-20,No issues
+INST0050,Minority Status Certificate,2024-06-10,Under Verification,,Requires resubmission
+INST0050,Annual Report,2024-10-04,Submitted,,No issues
+INST0051,Affiliation Certificate,2024-07-09,Rejected,2024-08-24,No issues
+INST0051,Land Documents,2024-01-22,Resubmission Required,2024-03-11,No issues
+INST0051,Building Completion Certificate,2024-01-17,Submitted,2024-02-03,No issues
+INST0051,Faculty Appointment Letters,2024-03-18,Resubmission Required,2024-04-26,Requires resubmission
+INST0051,Lab Equipment List,2024-03-12,Rejected,2024-05-09,No issues
+INST0051,Library Holdings Report,2024-08-28,Pending Review,,Requires resubmission
+INST0051,Audited Financial Statements,2024-07-15,Submitted,2024-09-06,No issues
+INST0051,NAAC/NBA Accreditation Certificate,2024-10-29,Resubmission Required,2024-11-22,Requires resubmission
+INST0051,Fire Safety NOC,2024-08-29,Submitted,2024-09-19,No issues
+INST0051,Hostel Approval Letter,2024-01-13,Under Verification,,Requires resubmission
+INST0051,Anti-Ragging Policy Document,2024-01-19,Under Verification,2024-03-10,No issues
+INST0051,Grievance Redressal Policy,2024-04-09,Under Verification,2024-05-31,No issues
+INST0051,UGC/AICTE Approval Letter,2024-11-12,Pending Review,2024-11-23,No issues
+INST0051,Minority Status Certificate,2024-12-20,Resubmission Required,2025-01-06,No issues
+INST0051,Annual Report,2024-08-26,Pending Review,,Requires resubmission
+INST0052,Affiliation Certificate,2024-07-08,Approved,,Requires resubmission
+INST0052,Land Documents,2024-08-24,Resubmission Required,2024-08-31,No issues
+INST0052,Building Completion Certificate,2024-09-27,Rejected,2024-10-10,No issues
+INST0052,Faculty Appointment Letters,2024-03-11,Approved,2024-05-05,No issues
+INST0052,Lab Equipment List,2024-10-12,Approved,2024-11-03,No issues
+INST0052,Library Holdings Report,2024-08-08,Pending Review,2024-09-15,No issues
+INST0052,Audited Financial Statements,2024-05-30,Approved,2024-06-09,No issues
+INST0052,NAAC/NBA Accreditation Certificate,2024-04-17,Resubmission Required,2024-05-14,No issues
+INST0052,Fire Safety NOC,2024-05-25,Approved,,No issues
+INST0052,Hostel Approval Letter,2024-08-16,Pending Review,2024-08-26,No issues
+INST0052,Anti-Ragging Policy Document,2024-04-15,Submitted,,No issues
+INST0052,Grievance Redressal Policy,2024-12-02,Resubmission Required,2024-12-11,No issues
+INST0052,UGC/AICTE Approval Letter,2024-10-17,Resubmission Required,2024-11-10,No issues
+INST0052,Minority Status Certificate,2024-09-23,Pending Review,2024-11-08,No issues
+INST0052,Annual Report,2024-03-16,Approved,2024-04-22,Requires resubmission
+INST0053,Affiliation Certificate,2024-08-20,Approved,,No issues
+INST0053,Land Documents,2024-06-23,Resubmission Required,2024-08-18,No issues
+INST0053,Building Completion Certificate,2024-08-24,Submitted,2024-10-14,No issues
+INST0053,Faculty Appointment Letters,2024-11-09,Submitted,2024-12-24,No issues
+INST0053,Lab Equipment List,2024-04-25,Pending Review,2024-05-09,No issues
+INST0053,Library Holdings Report,2024-03-25,Submitted,2024-05-13,No issues
+INST0053,Audited Financial Statements,2024-03-04,Submitted,,No issues
+INST0053,NAAC/NBA Accreditation Certificate,2024-02-23,Submitted,,Requires resubmission
+INST0053,Fire Safety NOC,2024-07-05,Submitted,2024-07-15,No issues
+INST0053,Hostel Approval Letter,2024-08-26,Under Verification,,No issues
+INST0053,Anti-Ragging Policy Document,2024-09-02,Pending Review,2024-10-03,No issues
+INST0053,Grievance Redressal Policy,2024-03-12,Resubmission Required,2024-05-02,Requires resubmission
+INST0053,UGC/AICTE Approval Letter,2024-01-12,Submitted,2024-02-28,No issues
+INST0053,Minority Status Certificate,2024-10-18,Approved,2024-10-27,Requires resubmission
+INST0053,Annual Report,2024-10-10,Under Verification,,No issues
+INST0054,Affiliation Certificate,2024-05-30,Approved,,No issues
+INST0054,Land Documents,2024-06-28,Rejected,2024-08-08,No issues
+INST0054,Building Completion Certificate,2024-08-15,Pending Review,2024-10-10,No issues
+INST0054,Faculty Appointment Letters,2024-01-21,Under Verification,2024-02-21,No issues
+INST0054,Lab Equipment List,2024-10-07,Under Verification,,No issues
+INST0054,Library Holdings Report,2024-08-11,Resubmission Required,2024-08-20,Requires resubmission
+INST0054,Audited Financial Statements,2024-02-14,Rejected,2024-03-23,No issues
+INST0054,NAAC/NBA Accreditation Certificate,2024-08-08,Under Verification,2024-10-03,No issues
+INST0054,Fire Safety NOC,2024-11-24,Pending Review,,No issues
+INST0054,Hostel Approval Letter,2024-04-25,Submitted,2024-05-19,No issues
+INST0054,Anti-Ragging Policy Document,2024-02-19,Resubmission Required,2024-03-14,No issues
+INST0054,Grievance Redressal Policy,2024-10-04,Under Verification,2024-11-06,Requires resubmission
+INST0054,UGC/AICTE Approval Letter,2024-10-24,Under Verification,2024-11-28,No issues
+INST0054,Minority Status Certificate,2024-06-07,Rejected,2024-07-02,No issues
+INST0054,Annual Report,2024-04-04,Pending Review,2024-04-10,No issues
+INST0055,Affiliation Certificate,2024-05-09,Submitted,2024-06-06,No issues
+INST0055,Land Documents,2024-01-16,Rejected,,No issues
+INST0055,Building Completion Certificate,2024-03-28,Rejected,2024-05-26,No issues
+INST0055,Faculty Appointment Letters,2024-11-01,Submitted,,No issues
+INST0055,Lab Equipment List,2024-12-13,Under Verification,,No issues
+INST0055,Library Holdings Report,2024-07-17,Under Verification,,Requires resubmission
+INST0055,Audited Financial Statements,2024-10-22,Pending Review,,No issues
+INST0055,NAAC/NBA Accreditation Certificate,2024-01-12,Pending Review,,No issues
+INST0055,Fire Safety NOC,2024-10-31,Resubmission Required,2024-12-28,No issues
+INST0055,Hostel Approval Letter,2024-10-10,Under Verification,2024-10-24,No issues
+INST0055,Anti-Ragging Policy Document,2024-08-12,Resubmission Required,2024-09-26,No issues
+INST0055,Grievance Redressal Policy,2024-09-02,Resubmission Required,,Requires resubmission
+INST0055,UGC/AICTE Approval Letter,2024-08-29,Submitted,,No issues
+INST0055,Minority Status Certificate,2024-06-08,Under Verification,2024-06-14,No issues
+INST0055,Annual Report,2024-03-16,Approved,,Requires resubmission
+INST0056,Affiliation Certificate,2024-08-13,Under Verification,2024-09-25,No issues
+INST0056,Land Documents,2024-05-03,Pending Review,2024-06-30,No issues
+INST0056,Building Completion Certificate,2024-02-26,Under Verification,2024-03-30,No issues
+INST0056,Faculty Appointment Letters,2024-12-05,Rejected,2025-01-02,Requires resubmission
+INST0056,Lab Equipment List,2024-11-29,Resubmission Required,2024-12-27,No issues
+INST0056,Library Holdings Report,2024-11-09,Under Verification,2024-11-19,No issues
+INST0056,Audited Financial Statements,2024-01-22,Rejected,2024-02-11,No issues
+INST0056,NAAC/NBA Accreditation Certificate,2024-08-04,Under Verification,2024-09-22,No issues
+INST0056,Fire Safety NOC,2024-10-20,Rejected,,No issues
+INST0056,Hostel Approval Letter,2024-07-05,Pending Review,2024-07-30,No issues
+INST0056,Anti-Ragging Policy Document,2024-07-24,Submitted,2024-08-13,No issues
+INST0056,Grievance Redressal Policy,2024-05-21,Resubmission Required,,Requires resubmission
+INST0056,UGC/AICTE Approval Letter,2024-02-13,Under Verification,2024-04-11,No issues
+INST0056,Minority Status Certificate,2024-04-18,Pending Review,2024-05-15,No issues
+INST0056,Annual Report,2024-02-12,Pending Review,,No issues
+INST0057,Affiliation Certificate,2024-03-23,Resubmission Required,,No issues
+INST0057,Land Documents,2024-09-07,Submitted,2024-09-16,No issues
+INST0057,Building Completion Certificate,2024-04-04,Rejected,2024-05-23,No issues
+INST0057,Faculty Appointment Letters,2024-03-29,Under Verification,2024-04-03,Requires resubmission
+INST0057,Lab Equipment List,2024-04-05,Resubmission Required,,No issues
+INST0057,Library Holdings Report,2024-02-23,Under Verification,2024-04-02,No issues
+INST0057,Audited Financial Statements,2024-07-11,Submitted,2024-09-06,No issues
+INST0057,NAAC/NBA Accreditation Certificate,2024-12-05,Pending Review,2025-01-07,No issues
+INST0057,Fire Safety NOC,2024-07-06,Pending Review,,Requires resubmission
+INST0057,Hostel Approval Letter,2024-07-30,Under Verification,2024-08-12,No issues
+INST0057,Anti-Ragging Policy Document,2024-10-01,Pending Review,2024-11-19,Requires resubmission
+INST0057,Grievance Redressal Policy,2024-07-06,Under Verification,2024-08-07,No issues
+INST0057,UGC/AICTE Approval Letter,2024-12-30,Under Verification,2025-01-22,No issues
+INST0057,Minority Status Certificate,2024-12-11,Approved,,No issues
+INST0057,Annual Report,2024-03-17,Pending Review,2024-04-10,No issues
+INST0058,Affiliation Certificate,2024-09-24,Resubmission Required,2024-11-22,Requires resubmission
+INST0058,Land Documents,2024-02-11,Approved,2024-03-24,No issues
+INST0058,Building Completion Certificate,2024-08-17,Submitted,2024-09-18,No issues
+INST0058,Faculty Appointment Letters,2024-11-23,Pending Review,2025-01-20,No issues
+INST0058,Lab Equipment List,2024-11-19,Approved,,No issues
+INST0058,Library Holdings Report,2024-05-19,Rejected,2024-07-15,Requires resubmission
+INST0058,Audited Financial Statements,2024-03-28,Submitted,2024-04-14,No issues
+INST0058,NAAC/NBA Accreditation Certificate,2024-02-23,Under Verification,2024-04-21,No issues
+INST0058,Fire Safety NOC,2024-10-31,Under Verification,2024-11-15,No issues
+INST0058,Hostel Approval Letter,2024-08-02,Under Verification,2024-09-25,No issues
+INST0058,Anti-Ragging Policy Document,2024-11-08,Rejected,2025-01-05,No issues
+INST0058,Grievance Redressal Policy,2024-06-12,Pending Review,,No issues
+INST0058,UGC/AICTE Approval Letter,2024-09-29,Resubmission Required,,No issues
+INST0058,Minority Status Certificate,2024-04-02,Submitted,2024-05-22,No issues
+INST0058,Annual Report,2024-04-15,Resubmission Required,2024-06-11,No issues
+INST0059,Affiliation Certificate,2024-11-15,Resubmission Required,2024-12-31,Requires resubmission
+INST0059,Land Documents,2024-06-17,Submitted,,No issues
+INST0059,Building Completion Certificate,2024-11-01,Submitted,2024-12-27,Requires resubmission
+INST0059,Faculty Appointment Letters,2024-07-06,Submitted,,No issues
+INST0059,Lab Equipment List,2024-08-05,Resubmission Required,,No issues
+INST0059,Library Holdings Report,2024-07-07,Pending Review,2024-08-04,No issues
+INST0059,Audited Financial Statements,2024-08-31,Pending Review,,No issues
+INST0059,NAAC/NBA Accreditation Certificate,2024-05-25,Rejected,,Requires resubmission
+INST0059,Fire Safety NOC,2024-02-16,Under Verification,2024-03-22,No issues
+INST0059,Hostel Approval Letter,2024-02-08,Submitted,2024-03-09,No issues
+INST0059,Anti-Ragging Policy Document,2024-06-06,Under Verification,2024-06-12,No issues
+INST0059,Grievance Redressal Policy,2024-10-18,Rejected,2024-12-14,Requires resubmission
+INST0059,UGC/AICTE Approval Letter,2024-12-11,Resubmission Required,2025-01-29,No issues
+INST0059,Minority Status Certificate,2024-07-18,Rejected,2024-08-10,No issues
+INST0059,Annual Report,2024-09-10,Submitted,2024-10-26,Requires resubmission
+INST0060,Affiliation Certificate,2024-01-12,Submitted,2024-02-12,No issues
+INST0060,Land Documents,2024-11-27,Pending Review,2025-01-03,Requires resubmission
+INST0060,Building Completion Certificate,2024-09-27,Rejected,2024-11-09,Requires resubmission
+INST0060,Faculty Appointment Letters,2024-09-30,Approved,2024-11-16,No issues
+INST0060,Lab Equipment List,2024-07-04,Approved,2024-08-08,No issues
+INST0060,Library Holdings Report,2024-07-28,Approved,,No issues
+INST0060,Audited Financial Statements,2024-01-22,Resubmission Required,,No issues
+INST0060,NAAC/NBA Accreditation Certificate,2024-07-03,Pending Review,,No issues
+INST0060,Fire Safety NOC,2024-06-15,Pending Review,2024-07-17,No issues
+INST0060,Hostel Approval Letter,2024-09-21,Resubmission Required,,Requires resubmission
+INST0060,Anti-Ragging Policy Document,2024-08-02,Pending Review,2024-09-28,No issues
+INST0060,Grievance Redressal Policy,2024-10-21,Rejected,2024-11-01,Requires resubmission
+INST0060,UGC/AICTE Approval Letter,2024-12-04,Pending Review,2025-01-06,Requires resubmission
+INST0060,Minority Status Certificate,2024-04-20,Pending Review,2024-05-23,No issues
+INST0060,Annual Report,2024-01-08,Under Verification,2024-02-01,Requires resubmission
+INST0061,Affiliation Certificate,2024-02-14,Rejected,2024-03-05,No issues
+INST0061,Land Documents,2024-01-09,Rejected,2024-01-26,Requires resubmission
+INST0061,Building Completion Certificate,2024-01-15,Submitted,2024-02-22,No issues
+INST0061,Faculty Appointment Letters,2024-04-22,Approved,2024-04-27,No issues
+INST0061,Lab Equipment List,2024-04-19,Submitted,2024-06-11,No issues
+INST0061,Library Holdings Report,2024-12-10,Approved,,No issues
+INST0061,Audited Financial Statements,2024-11-29,Submitted,,Requires resubmission
+INST0061,NAAC/NBA Accreditation Certificate,2024-05-13,Submitted,2024-06-29,Requires resubmission
+INST0061,Fire Safety NOC,2024-05-20,Under Verification,,Requires resubmission
+INST0061,Hostel Approval Letter,2024-11-14,Pending Review,2025-01-08,No issues
+INST0061,Anti-Ragging Policy Document,2024-05-16,Under Verification,2024-06-09,No issues
+INST0061,Grievance Redressal Policy,2024-10-28,Pending Review,2024-12-19,No issues
+INST0061,UGC/AICTE Approval Letter,2024-01-06,Resubmission Required,2024-02-27,No issues
+INST0061,Minority Status Certificate,2024-07-15,Resubmission Required,,No issues
+INST0061,Annual Report,2024-12-03,Rejected,2025-01-31,No issues
+INST0062,Affiliation Certificate,2024-11-14,Approved,2024-12-01,No issues
+INST0062,Land Documents,2024-07-21,Rejected,2024-09-02,No issues
+INST0062,Building Completion Certificate,2024-01-14,Submitted,2024-03-02,No issues
+INST0062,Faculty Appointment Letters,2024-08-01,Resubmission Required,,Requires resubmission
+INST0062,Lab Equipment List,2024-03-16,Under Verification,2024-04-17,No issues
+INST0062,Library Holdings Report,2024-01-28,Rejected,2024-03-21,No issues
+INST0062,Audited Financial Statements,2024-04-07,Resubmission Required,2024-05-21,No issues
+INST0062,NAAC/NBA Accreditation Certificate,2024-12-08,Under Verification,2025-01-03,No issues
+INST0062,Fire Safety NOC,2024-06-21,Under Verification,,No issues
+INST0062,Hostel Approval Letter,2024-08-01,Rejected,2024-09-14,No issues
+INST0062,Anti-Ragging Policy Document,2024-03-05,Pending Review,2024-04-29,No issues
+INST0062,Grievance Redressal Policy,2024-12-17,Approved,2025-02-02,No issues
+INST0062,UGC/AICTE Approval Letter,2024-08-12,Pending Review,2024-09-24,No issues
+INST0062,Minority Status Certificate,2024-03-28,Pending Review,2024-05-11,No issues
+INST0062,Annual Report,2024-02-19,Pending Review,,No issues
+INST0063,Affiliation Certificate,2024-05-16,Rejected,2024-06-20,No issues
+INST0063,Land Documents,2024-04-21,Submitted,,Requires resubmission
+INST0063,Building Completion Certificate,2024-04-10,Submitted,2024-05-12,No issues
+INST0063,Faculty Appointment Letters,2024-01-25,Resubmission Required,2024-03-10,No issues
+INST0063,Lab Equipment List,2024-02-07,Pending Review,,No issues
+INST0063,Library Holdings Report,2024-06-16,Rejected,,No issues
+INST0063,Audited Financial Statements,2024-05-31,Submitted,,No issues
+INST0063,NAAC/NBA Accreditation Certificate,2024-12-09,Under Verification,2024-12-14,No issues
+INST0063,Fire Safety NOC,2024-05-05,Approved,2024-06-03,No issues
+INST0063,Hostel Approval Letter,2024-07-29,Pending Review,2024-09-25,No issues
+INST0063,Anti-Ragging Policy Document,2024-02-11,Approved,,Requires resubmission
+INST0063,Grievance Redressal Policy,2024-12-25,Approved,,No issues
+INST0063,UGC/AICTE Approval Letter,2024-02-14,Submitted,2024-02-24,Requires resubmission
+INST0063,Minority Status Certificate,2024-02-08,Resubmission Required,2024-02-22,No issues
+INST0063,Annual Report,2024-09-30,Under Verification,,No issues
+INST0064,Affiliation Certificate,2024-01-15,Submitted,2024-02-28,No issues
+INST0064,Land Documents,2024-06-02,Pending Review,2024-06-22,No issues
+INST0064,Building Completion Certificate,2024-03-09,Approved,2024-04-02,No issues
+INST0064,Faculty Appointment Letters,2024-04-02,Rejected,2024-05-18,No issues
+INST0064,Lab Equipment List,2024-04-04,Pending Review,,Requires resubmission
+INST0064,Library Holdings Report,2024-09-12,Pending Review,2024-11-08,No issues
+INST0064,Audited Financial Statements,2024-10-24,Under Verification,2024-11-10,No issues
+INST0064,NAAC/NBA Accreditation Certificate,2024-03-13,Resubmission Required,2024-03-19,No issues
+INST0064,Fire Safety NOC,2024-10-05,Rejected,2024-11-17,No issues
+INST0064,Hostel Approval Letter,2024-07-24,Submitted,2024-08-02,Requires resubmission
+INST0064,Anti-Ragging Policy Document,2024-10-02,Rejected,2024-10-23,No issues
+INST0064,Grievance Redressal Policy,2024-01-13,Approved,2024-02-14,No issues
+INST0064,UGC/AICTE Approval Letter,2024-07-13,Pending Review,2024-08-04,No issues
+INST0064,Minority Status Certificate,2024-07-10,Pending Review,2024-08-05,Requires resubmission
+INST0064,Annual Report,2024-11-13,Submitted,2024-12-11,No issues
+INST0065,Affiliation Certificate,2024-08-04,Resubmission Required,2024-09-12,Requires resubmission
+INST0065,Land Documents,2024-12-23,Pending Review,2025-01-26,No issues
+INST0065,Building Completion Certificate,2024-05-23,Pending Review,2024-07-06,No issues
+INST0065,Faculty Appointment Letters,2024-08-07,Approved,2024-08-30,No issues
+INST0065,Lab Equipment List,2024-06-21,Approved,2024-07-22,No issues
+INST0065,Library Holdings Report,2024-01-06,Resubmission Required,2024-02-02,No issues
+INST0065,Audited Financial Statements,2024-12-02,Approved,2024-12-17,No issues
+INST0065,NAAC/NBA Accreditation Certificate,2024-10-10,Rejected,2024-11-21,Requires resubmission
+INST0065,Fire Safety NOC,2024-03-30,Resubmission Required,,No issues
+INST0065,Hostel Approval Letter,2024-08-09,Under Verification,2024-10-03,No issues
+INST0065,Anti-Ragging Policy Document,2024-08-01,Rejected,2024-08-14,No issues
+INST0065,Grievance Redressal Policy,2024-07-09,Resubmission Required,,No issues
+INST0065,UGC/AICTE Approval Letter,2024-09-02,Pending Review,2024-09-13,No issues
+INST0065,Minority Status Certificate,2024-08-17,Submitted,,No issues
+INST0065,Annual Report,2024-10-24,Under Verification,2024-12-17,No issues
+INST0066,Affiliation Certificate,2024-07-05,Rejected,2024-08-13,No issues
+INST0066,Land Documents,2024-01-03,Under Verification,2024-02-11,No issues
+INST0066,Building Completion Certificate,2024-09-09,Submitted,2024-10-14,No issues
+INST0066,Faculty Appointment Letters,2024-04-25,Approved,,No issues
+INST0066,Lab Equipment List,2024-11-30,Pending Review,,No issues
+INST0066,Library Holdings Report,2024-10-18,Pending Review,,No issues
+INST0066,Audited Financial Statements,2024-12-26,Rejected,,Requires resubmission
+INST0066,NAAC/NBA Accreditation Certificate,2024-08-09,Submitted,2024-08-26,Requires resubmission
+INST0066,Fire Safety NOC,2024-03-19,Approved,2024-04-21,Requires resubmission
+INST0066,Hostel Approval Letter,2024-07-10,Resubmission Required,2024-08-21,No issues
+INST0066,Anti-Ragging Policy Document,2024-11-05,Resubmission Required,2024-12-16,No issues
+INST0066,Grievance Redressal Policy,2024-04-03,Rejected,2024-04-28,No issues
+INST0066,UGC/AICTE Approval Letter,2024-10-17,Approved,2024-12-10,No issues
+INST0066,Minority Status Certificate,2024-09-29,Approved,,No issues
+INST0066,Annual Report,2024-12-15,Submitted,2025-01-27,No issues
+INST0067,Affiliation Certificate,2024-05-27,Pending Review,,Requires resubmission
+INST0067,Land Documents,2024-07-19,Submitted,2024-07-25,No issues
+INST0067,Building Completion Certificate,2024-12-07,Approved,2025-01-02,Requires resubmission
+INST0067,Faculty Appointment Letters,2024-09-07,Approved,,No issues
+INST0067,Lab Equipment List,2024-04-06,Under Verification,2024-04-14,No issues
+INST0067,Library Holdings Report,2024-10-09,Submitted,2024-11-14,No issues
+INST0067,Audited Financial Statements,2024-04-14,Resubmission Required,2024-04-24,No issues
+INST0067,NAAC/NBA Accreditation Certificate,2024-03-27,Submitted,2024-04-24,No issues
+INST0067,Fire Safety NOC,2024-01-18,Rejected,2024-03-11,No issues
+INST0067,Hostel Approval Letter,2024-07-07,Approved,2024-07-26,No issues
+INST0067,Anti-Ragging Policy Document,2024-10-12,Pending Review,2024-10-20,No issues
+INST0067,Grievance Redressal Policy,2024-05-25,Resubmission Required,2024-07-08,No issues
+INST0067,UGC/AICTE Approval Letter,2024-07-11,Under Verification,2024-09-02,No issues
+INST0067,Minority Status Certificate,2024-10-11,Submitted,2024-10-29,Requires resubmission
+INST0067,Annual Report,2024-11-27,Resubmission Required,2025-01-21,No issues
+INST0068,Affiliation Certificate,2024-11-23,Submitted,2025-01-15,No issues
+INST0068,Land Documents,2024-03-23,Under Verification,2024-05-21,No issues
+INST0068,Building Completion Certificate,2024-10-12,Under Verification,2024-10-27,No issues
+INST0068,Faculty Appointment Letters,2024-02-11,Resubmission Required,,Requires resubmission
+INST0068,Lab Equipment List,2024-09-03,Resubmission Required,2024-10-15,No issues
+INST0068,Library Holdings Report,2024-07-25,Pending Review,2024-08-20,No issues
+INST0068,Audited Financial Statements,2024-02-26,Pending Review,,No issues
+INST0068,NAAC/NBA Accreditation Certificate,2024-11-03,Rejected,2024-11-13,Requires resubmission
+INST0068,Fire Safety NOC,2024-08-06,Under Verification,2024-08-26,No issues
+INST0068,Hostel Approval Letter,2024-02-23,Under Verification,,No issues
+INST0068,Anti-Ragging Policy Document,2024-03-14,Submitted,2024-04-04,No issues
+INST0068,Grievance Redressal Policy,2024-06-29,Approved,,No issues
+INST0068,UGC/AICTE Approval Letter,2024-07-24,Pending Review,2024-08-04,No issues
+INST0068,Minority Status Certificate,2024-05-04,Resubmission Required,2024-05-20,No issues
+INST0068,Annual Report,2024-12-26,Rejected,2025-02-22,No issues
+INST0069,Affiliation Certificate,2024-07-29,Submitted,2024-09-16,Requires resubmission
+INST0069,Land Documents,2024-11-30,Submitted,2024-12-30,Requires resubmission
+INST0069,Building Completion Certificate,2024-04-18,Submitted,2024-05-19,No issues
+INST0069,Faculty Appointment Letters,2024-05-09,Resubmission Required,2024-06-15,No issues
+INST0069,Lab Equipment List,2024-11-29,Pending Review,2025-01-07,Requires resubmission
+INST0069,Library Holdings Report,2024-02-03,Pending Review,2024-03-19,No issues
+INST0069,Audited Financial Statements,2024-10-13,Submitted,2024-10-24,No issues
+INST0069,NAAC/NBA Accreditation Certificate,2024-09-26,Approved,2024-10-06,Requires resubmission
+INST0069,Fire Safety NOC,2024-08-13,Resubmission Required,2024-09-07,No issues
+INST0069,Hostel Approval Letter,2024-04-06,Approved,,No issues
+INST0069,Anti-Ragging Policy Document,2024-07-22,Resubmission Required,2024-09-05,No issues
+INST0069,Grievance Redressal Policy,2024-07-27,Pending Review,,No issues
+INST0069,UGC/AICTE Approval Letter,2024-05-09,Rejected,2024-07-02,No issues
+INST0069,Minority Status Certificate,2024-08-02,Submitted,2024-09-01,No issues
+INST0069,Annual Report,2024-01-25,Rejected,2024-03-12,No issues
+INST0070,Affiliation Certificate,2024-12-09,Submitted,,Requires resubmission
+INST0070,Land Documents,2024-08-16,Submitted,2024-09-21,No issues
+INST0070,Building Completion Certificate,2024-05-16,Rejected,2024-06-06,No issues
+INST0070,Faculty Appointment Letters,2024-04-03,Pending Review,,No issues
+INST0070,Lab Equipment List,2024-07-01,Approved,,No issues
+INST0070,Library Holdings Report,2024-09-30,Rejected,2024-10-24,No issues
+INST0070,Audited Financial Statements,2024-01-17,Rejected,2024-03-10,No issues
+INST0070,NAAC/NBA Accreditation Certificate,2024-12-03,Pending Review,2025-01-23,Requires resubmission
+INST0070,Fire Safety NOC,2024-07-23,Under Verification,,No issues
+INST0070,Hostel Approval Letter,2024-01-19,Approved,,No issues
+INST0070,Anti-Ragging Policy Document,2024-06-02,Submitted,,No issues
+INST0070,Grievance Redressal Policy,2024-06-29,Submitted,,No issues
+INST0070,UGC/AICTE Approval Letter,2024-09-29,Under Verification,,No issues
+INST0070,Minority Status Certificate,2024-11-14,Approved,2025-01-06,No issues
+INST0070,Annual Report,2024-11-03,Resubmission Required,2024-12-31,No issues
+INST0071,Affiliation Certificate,2024-07-07,Submitted,2024-07-12,Requires resubmission
+INST0071,Land Documents,2024-04-27,Rejected,2024-05-09,No issues
+INST0071,Building Completion Certificate,2024-05-13,Submitted,2024-06-02,No issues
+INST0071,Faculty Appointment Letters,2024-06-02,Submitted,,No issues
+INST0071,Lab Equipment List,2024-10-27,Under Verification,2024-11-03,No issues
+INST0071,Library Holdings Report,2024-01-02,Submitted,2024-02-05,No issues
+INST0071,Audited Financial Statements,2024-02-13,Resubmission Required,2024-03-02,No issues
+INST0071,NAAC/NBA Accreditation Certificate,2024-10-08,Under Verification,2024-11-29,Requires resubmission
+INST0071,Fire Safety NOC,2024-08-21,Rejected,2024-09-09,No issues
+INST0071,Hostel Approval Letter,2024-09-10,Approved,,Requires resubmission
+INST0071,Anti-Ragging Policy Document,2024-07-05,Under Verification,2024-09-02,No issues
+INST0071,Grievance Redressal Policy,2024-04-09,Approved,2024-05-02,No issues
+INST0071,UGC/AICTE Approval Letter,2024-08-25,Under Verification,,Requires resubmission
+INST0071,Minority Status Certificate,2024-01-12,Resubmission Required,2024-03-10,No issues
+INST0071,Annual Report,2024-03-11,Resubmission Required,2024-04-03,No issues
+INST0072,Affiliation Certificate,2024-02-22,Pending Review,,No issues
+INST0072,Land Documents,2024-05-22,Rejected,2024-05-31,No issues
+INST0072,Building Completion Certificate,2024-09-27,Resubmission Required,,No issues
+INST0072,Faculty Appointment Letters,2024-11-23,Resubmission Required,2024-12-08,No issues
+INST0072,Lab Equipment List,2024-02-04,Resubmission Required,2024-04-03,No issues
+INST0072,Library Holdings Report,2024-10-20,Approved,2024-12-09,Requires resubmission
+INST0072,Audited Financial Statements,2024-05-01,Pending Review,,No issues
+INST0072,NAAC/NBA Accreditation Certificate,2024-09-13,Approved,2024-09-21,Requires resubmission
+INST0072,Fire Safety NOC,2024-04-15,Approved,2024-04-23,No issues
+INST0072,Hostel Approval Letter,2024-05-09,Approved,,No issues
+INST0072,Anti-Ragging Policy Document,2024-05-04,Submitted,2024-05-20,No issues
+INST0072,Grievance Redressal Policy,2024-09-06,Under Verification,2024-11-02,Requires resubmission
+INST0072,UGC/AICTE Approval Letter,2024-07-30,Under Verification,,Requires resubmission
+INST0072,Minority Status Certificate,2024-09-09,Approved,2024-11-06,No issues
+INST0072,Annual Report,2024-05-28,Resubmission Required,,No issues
+INST0073,Affiliation Certificate,2024-08-03,Submitted,2024-08-16,No issues
+INST0073,Land Documents,2024-10-20,Under Verification,,No issues
+INST0073,Building Completion Certificate,2024-11-25,Submitted,2024-12-05,No issues
+INST0073,Faculty Appointment Letters,2024-10-20,Rejected,2024-11-03,No issues
+INST0073,Lab Equipment List,2024-12-06,Submitted,,No issues
+INST0073,Library Holdings Report,2024-08-07,Under Verification,,No issues
+INST0073,Audited Financial Statements,2024-10-09,Submitted,,No issues
+INST0073,NAAC/NBA Accreditation Certificate,2024-02-01,Pending Review,2024-03-01,No issues
+INST0073,Fire Safety NOC,2024-02-26,Resubmission Required,,No issues
+INST0073,Hostel Approval Letter,2024-10-13,Submitted,,No issues
+INST0073,Anti-Ragging Policy Document,2024-01-18,Rejected,,Requires resubmission
+INST0073,Grievance Redressal Policy,2024-10-17,Approved,2024-12-14,No issues
+INST0073,UGC/AICTE Approval Letter,2024-03-28,Under Verification,2024-05-01,No issues
+INST0073,Minority Status Certificate,2024-12-08,Approved,2024-12-23,No issues
+INST0073,Annual Report,2024-06-12,Submitted,2024-06-29,No issues
+INST0074,Affiliation Certificate,2024-07-28,Approved,2024-08-20,No issues
+INST0074,Land Documents,2024-11-05,Under Verification,,No issues
+INST0074,Building Completion Certificate,2024-11-04,Approved,,No issues
+INST0074,Faculty Appointment Letters,2024-01-05,Resubmission Required,,No issues
+INST0074,Lab Equipment List,2024-10-11,Pending Review,,Requires resubmission
+INST0074,Library Holdings Report,2024-09-11,Pending Review,,No issues
+INST0074,Audited Financial Statements,2024-03-22,Under Verification,2024-04-17,Requires resubmission
+INST0074,NAAC/NBA Accreditation Certificate,2024-10-08,Resubmission Required,2024-10-24,No issues
+INST0074,Fire Safety NOC,2024-02-01,Rejected,,No issues
+INST0074,Hostel Approval Letter,2024-11-25,Rejected,2025-01-09,No issues
+INST0074,Anti-Ragging Policy Document,2024-05-22,Under Verification,,No issues
+INST0074,Grievance Redressal Policy,2024-09-11,Rejected,2024-10-21,No issues
+INST0074,UGC/AICTE Approval Letter,2024-01-11,Rejected,2024-02-21,No issues
+INST0074,Minority Status Certificate,2024-08-24,Pending Review,,No issues
+INST0074,Annual Report,2024-05-30,Rejected,2024-07-03,No issues
+INST0075,Affiliation Certificate,2024-04-13,Approved,2024-06-09,Requires resubmission
+INST0075,Land Documents,2024-03-30,Submitted,2024-05-21,Requires resubmission
+INST0075,Building Completion Certificate,2024-01-12,Resubmission Required,2024-03-08,No issues
+INST0075,Faculty Appointment Letters,2024-04-08,Resubmission Required,,Requires resubmission
+INST0075,Lab Equipment List,2024-04-12,Approved,2024-06-03,No issues
+INST0075,Library Holdings Report,2024-02-11,Submitted,2024-04-08,No issues
+INST0075,Audited Financial Statements,2024-04-14,Approved,2024-06-08,Requires resubmission
+INST0075,NAAC/NBA Accreditation Certificate,2024-05-22,Rejected,2024-05-31,No issues
+INST0075,Fire Safety NOC,2024-11-02,Resubmission Required,,No issues
+INST0075,Hostel Approval Letter,2024-12-01,Under Verification,2024-12-30,No issues
+INST0075,Anti-Ragging Policy Document,2024-04-10,Approved,2024-06-06,No issues
+INST0075,Grievance Redressal Policy,2024-03-03,Submitted,2024-04-10,No issues
+INST0075,UGC/AICTE Approval Letter,2024-12-14,Approved,2025-02-01,No issues
+INST0075,Minority Status Certificate,2024-06-18,Rejected,2024-08-13,No issues
+INST0075,Annual Report,2024-01-01,Approved,,Requires resubmission
+INST0076,Affiliation Certificate,2024-09-07,Pending Review,,No issues
+INST0076,Land Documents,2024-09-02,Submitted,,No issues
+INST0076,Building Completion Certificate,2024-05-29,Pending Review,,No issues
+INST0076,Faculty Appointment Letters,2024-07-17,Submitted,,No issues
+INST0076,Lab Equipment List,2024-09-03,Pending Review,2024-10-24,No issues
+INST0076,Library Holdings Report,2024-08-03,Submitted,2024-09-02,No issues
+INST0076,Audited Financial Statements,2024-01-27,Under Verification,2024-03-01,No issues
+INST0076,NAAC/NBA Accreditation Certificate,2024-07-13,Approved,2024-08-08,No issues
+INST0076,Fire Safety NOC,2024-05-03,Rejected,,No issues
+INST0076,Hostel Approval Letter,2024-12-16,Resubmission Required,2025-01-12,No issues
+INST0076,Anti-Ragging Policy Document,2024-07-25,Rejected,2024-08-14,No issues
+INST0076,Grievance Redressal Policy,2024-05-24,Pending Review,2024-06-10,No issues
+INST0076,UGC/AICTE Approval Letter,2024-07-24,Under Verification,,No issues
+INST0076,Minority Status Certificate,2024-01-19,Submitted,2024-01-30,Requires resubmission
+INST0076,Annual Report,2024-03-08,Rejected,2024-03-14,Requires resubmission
+INST0077,Affiliation Certificate,2024-02-11,Rejected,2024-03-25,No issues
+INST0077,Land Documents,2024-01-10,Rejected,2024-03-05,Requires resubmission
+INST0077,Building Completion Certificate,2024-04-01,Rejected,2024-04-19,No issues
+INST0077,Faculty Appointment Letters,2024-02-18,Rejected,,Requires resubmission
+INST0077,Lab Equipment List,2024-03-02,Resubmission Required,2024-04-15,No issues
+INST0077,Library Holdings Report,2024-05-26,Rejected,2024-07-02,No issues
+INST0077,Audited Financial Statements,2024-04-06,Submitted,2024-05-23,No issues
+INST0077,NAAC/NBA Accreditation Certificate,2024-04-17,Submitted,2024-04-27,No issues
+INST0077,Fire Safety NOC,2024-08-06,Resubmission Required,2024-08-26,No issues
+INST0077,Hostel Approval Letter,2024-06-30,Rejected,2024-07-09,No issues
+INST0077,Anti-Ragging Policy Document,2024-07-16,Submitted,2024-08-08,No issues
+INST0077,Grievance Redressal Policy,2024-10-03,Pending Review,2024-11-16,No issues
+INST0077,UGC/AICTE Approval Letter,2024-08-24,Under Verification,2024-10-22,No issues
+INST0077,Minority Status Certificate,2024-04-18,Resubmission Required,2024-06-16,No issues
+INST0077,Annual Report,2024-03-27,Pending Review,2024-04-02,No issues
+INST0078,Affiliation Certificate,2024-04-27,Approved,,No issues
+INST0078,Land Documents,2024-11-24,Approved,,No issues
+INST0078,Building Completion Certificate,2024-04-09,Approved,2024-04-18,No issues
+INST0078,Faculty Appointment Letters,2024-09-07,Under Verification,,Requires resubmission
+INST0078,Lab Equipment List,2024-07-15,Under Verification,,No issues
+INST0078,Library Holdings Report,2024-07-14,Rejected,2024-08-01,No issues
+INST0078,Audited Financial Statements,2024-02-26,Submitted,2024-03-19,No issues
+INST0078,NAAC/NBA Accreditation Certificate,2024-07-21,Submitted,,No issues
+INST0078,Fire Safety NOC,2024-10-14,Under Verification,2024-11-02,No issues
+INST0078,Hostel Approval Letter,2024-08-01,Under Verification,2024-09-19,No issues
+INST0078,Anti-Ragging Policy Document,2024-07-31,Submitted,,No issues
+INST0078,Grievance Redressal Policy,2024-11-10,Under Verification,,No issues
+INST0078,UGC/AICTE Approval Letter,2024-01-27,Submitted,2024-03-10,No issues
+INST0078,Minority Status Certificate,2024-03-12,Under Verification,2024-04-19,Requires resubmission
+INST0078,Annual Report,2024-02-07,Submitted,,No issues
+INST0079,Affiliation Certificate,2024-07-18,Approved,2024-08-26,No issues
+INST0079,Land Documents,2024-08-07,Under Verification,2024-09-19,No issues
+INST0079,Building Completion Certificate,2024-07-22,Resubmission Required,,No issues
+INST0079,Faculty Appointment Letters,2024-10-05,Rejected,,Requires resubmission
+INST0079,Lab Equipment List,2024-03-08,Submitted,2024-04-06,No issues
+INST0079,Library Holdings Report,2024-12-16,Under Verification,2024-12-25,Requires resubmission
+INST0079,Audited Financial Statements,2024-12-23,Approved,2025-02-04,No issues
+INST0079,NAAC/NBA Accreditation Certificate,2024-04-17,Resubmission Required,2024-04-25,Requires resubmission
+INST0079,Fire Safety NOC,2024-09-08,Approved,2024-10-21,Requires resubmission
+INST0079,Hostel Approval Letter,2024-02-14,Under Verification,2024-03-23,No issues
+INST0079,Anti-Ragging Policy Document,2024-11-21,Pending Review,2025-01-14,No issues
+INST0079,Grievance Redressal Policy,2024-12-07,Rejected,2024-12-14,Requires resubmission
+INST0079,UGC/AICTE Approval Letter,2024-06-24,Rejected,,No issues
+INST0079,Minority Status Certificate,2024-01-04,Submitted,,No issues
+INST0079,Annual Report,2024-07-29,Submitted,2024-08-12,No issues
+INST0080,Affiliation Certificate,2024-07-29,Resubmission Required,,No issues
+INST0080,Land Documents,2024-09-15,Resubmission Required,2024-10-26,No issues
+INST0080,Building Completion Certificate,2024-02-25,Rejected,2024-04-09,No issues
+INST0080,Faculty Appointment Letters,2024-11-29,Resubmission Required,,No issues
+INST0080,Lab Equipment List,2024-08-19,Submitted,,No issues
+INST0080,Library Holdings Report,2024-09-05,Under Verification,2024-09-11,Requires resubmission
+INST0080,Audited Financial Statements,2024-01-22,Pending Review,2024-03-21,No issues
+INST0080,NAAC/NBA Accreditation Certificate,2024-08-03,Rejected,2024-09-15,No issues
+INST0080,Fire Safety NOC,2024-06-29,Approved,2024-07-16,Requires resubmission
+INST0080,Hostel Approval Letter,2024-02-09,Pending Review,2024-03-29,No issues
+INST0080,Anti-Ragging Policy Document,2024-01-05,Rejected,2024-01-16,No issues
+INST0080,Grievance Redressal Policy,2024-12-27,Pending Review,2025-01-03,No issues
+INST0080,UGC/AICTE Approval Letter,2024-03-06,Under Verification,2024-04-11,No issues
+INST0080,Minority Status Certificate,2024-07-17,Rejected,,No issues
+INST0080,Annual Report,2024-03-31,Approved,2024-05-12,No issues
+INST0081,Affiliation Certificate,2024-12-05,Under Verification,,Requires resubmission
+INST0081,Land Documents,2024-03-12,Submitted,2024-05-07,No issues
+INST0081,Building Completion Certificate,2024-08-26,Approved,,No issues
+INST0081,Faculty Appointment Letters,2024-10-19,Approved,2024-11-23,No issues
+INST0081,Lab Equipment List,2024-05-02,Submitted,2024-05-24,Requires resubmission
+INST0081,Library Holdings Report,2024-12-23,Under Verification,,No issues
+INST0081,Audited Financial Statements,2024-06-17,Rejected,,No issues
+INST0081,NAAC/NBA Accreditation Certificate,2024-06-29,Under Verification,,No issues
+INST0081,Fire Safety NOC,2024-12-12,Pending Review,2025-01-30,No issues
+INST0081,Hostel Approval Letter,2024-01-07,Rejected,,Requires resubmission
+INST0081,Anti-Ragging Policy Document,2024-08-13,Approved,2024-09-18,No issues
+INST0081,Grievance Redressal Policy,2024-05-26,Resubmission Required,2024-06-28,No issues
+INST0081,UGC/AICTE Approval Letter,2024-06-27,Rejected,2024-07-04,No issues
+INST0081,Minority Status Certificate,2024-04-06,Pending Review,2024-04-21,No issues
+INST0081,Annual Report,2024-02-08,Approved,2024-03-29,Requires resubmission
+INST0082,Affiliation Certificate,2024-04-20,Pending Review,2024-04-25,No issues
+INST0082,Land Documents,2024-04-12,Resubmission Required,2024-05-29,No issues
+INST0082,Building Completion Certificate,2024-07-09,Resubmission Required,2024-07-31,No issues
+INST0082,Faculty Appointment Letters,2024-03-09,Under Verification,2024-04-16,No issues
+INST0082,Lab Equipment List,2024-01-10,Under Verification,,No issues
+INST0082,Library Holdings Report,2024-02-18,Submitted,2024-04-10,No issues
+INST0082,Audited Financial Statements,2024-08-05,Approved,2024-09-23,No issues
+INST0082,NAAC/NBA Accreditation Certificate,2024-08-23,Rejected,,Requires resubmission
+INST0082,Fire Safety NOC,2024-05-02,Rejected,,Requires resubmission
+INST0082,Hostel Approval Letter,2024-02-16,Pending Review,2024-03-07,Requires resubmission
+INST0082,Anti-Ragging Policy Document,2024-06-03,Resubmission Required,2024-07-15,No issues
+INST0082,Grievance Redressal Policy,2024-09-20,Resubmission Required,2024-10-01,Requires resubmission
+INST0082,UGC/AICTE Approval Letter,2024-12-06,Approved,2024-12-30,No issues
+INST0082,Minority Status Certificate,2024-09-05,Resubmission Required,2024-09-18,No issues
+INST0082,Annual Report,2024-10-11,Under Verification,2024-11-20,Requires resubmission
+INST0083,Affiliation Certificate,2024-02-06,Submitted,,No issues
+INST0083,Land Documents,2024-12-01,Resubmission Required,2025-01-22,No issues
+INST0083,Building Completion Certificate,2024-08-12,Rejected,2024-09-12,Requires resubmission
+INST0083,Faculty Appointment Letters,2024-10-31,Rejected,2024-12-02,No issues
+INST0083,Lab Equipment List,2024-05-14,Pending Review,2024-06-28,No issues
+INST0083,Library Holdings Report,2024-11-17,Pending Review,2025-01-13,No issues
+INST0083,Audited Financial Statements,2024-11-25,Resubmission Required,2024-12-24,No issues
+INST0083,NAAC/NBA Accreditation Certificate,2024-01-06,Rejected,2024-01-16,No issues
+INST0083,Fire Safety NOC,2024-03-22,Resubmission Required,2024-04-07,No issues
+INST0083,Hostel Approval Letter,2024-04-12,Submitted,2024-05-06,Requires resubmission
+INST0083,Anti-Ragging Policy Document,2024-09-07,Rejected,2024-11-02,No issues
+INST0083,Grievance Redressal Policy,2024-09-15,Resubmission Required,2024-09-30,No issues
+INST0083,UGC/AICTE Approval Letter,2024-10-27,Approved,2024-11-01,No issues
+INST0083,Minority Status Certificate,2024-01-28,Pending Review,,No issues
+INST0083,Annual Report,2024-07-25,Submitted,,No issues
+INST0084,Affiliation Certificate,2024-07-11,Under Verification,2024-09-04,No issues
+INST0084,Land Documents,2024-03-15,Submitted,,No issues
+INST0084,Building Completion Certificate,2024-08-02,Pending Review,2024-09-14,No issues
+INST0084,Faculty Appointment Letters,2024-02-18,Approved,2024-03-30,No issues
+INST0084,Lab Equipment List,2024-05-11,Under Verification,2024-07-07,Requires resubmission
+INST0084,Library Holdings Report,2024-11-28,Resubmission Required,2025-01-06,Requires resubmission
+INST0084,Audited Financial Statements,2024-08-04,Submitted,2024-08-27,Requires resubmission
+INST0084,NAAC/NBA Accreditation Certificate,2024-11-02,Pending Review,,No issues
+INST0084,Fire Safety NOC,2024-12-22,Under Verification,,Requires resubmission
+INST0084,Hostel Approval Letter,2024-06-28,Submitted,2024-08-21,No issues
+INST0084,Anti-Ragging Policy Document,2024-03-06,Rejected,2024-04-23,Requires resubmission
+INST0084,Grievance Redressal Policy,2024-03-25,Pending Review,2024-04-29,No issues
+INST0084,UGC/AICTE Approval Letter,2024-02-18,Under Verification,,Requires resubmission
+INST0084,Minority Status Certificate,2024-02-28,Approved,2024-04-11,No issues
+INST0084,Annual Report,2024-01-02,Pending Review,,No issues
+INST0085,Affiliation Certificate,2024-03-22,Rejected,2024-04-07,No issues
+INST0085,Land Documents,2024-09-03,Rejected,,No issues
+INST0085,Building Completion Certificate,2024-04-15,Submitted,2024-06-01,No issues
+INST0085,Faculty Appointment Letters,2024-12-27,Under Verification,2025-02-02,Requires resubmission
+INST0085,Lab Equipment List,2024-01-09,Rejected,,No issues
+INST0085,Library Holdings Report,2024-05-22,Rejected,2024-07-07,No issues
+INST0085,Audited Financial Statements,2024-09-16,Under Verification,2024-11-08,No issues
+INST0085,NAAC/NBA Accreditation Certificate,2024-03-15,Approved,2024-05-09,No issues
+INST0085,Fire Safety NOC,2024-11-15,Approved,,No issues
+INST0085,Hostel Approval Letter,2024-09-11,Submitted,,No issues
+INST0085,Anti-Ragging Policy Document,2024-07-14,Under Verification,2024-08-20,No issues
+INST0085,Grievance Redressal Policy,2024-01-08,Rejected,2024-02-25,Requires resubmission
+INST0085,UGC/AICTE Approval Letter,2024-02-14,Submitted,2024-03-21,No issues
+INST0085,Minority Status Certificate,2024-01-30,Rejected,,No issues
+INST0085,Annual Report,2024-07-03,Submitted,,No issues
+INST0086,Affiliation Certificate,2024-03-02,Submitted,2024-03-10,No issues
+INST0086,Land Documents,2024-08-18,Submitted,2024-10-16,Requires resubmission
+INST0086,Building Completion Certificate,2024-09-02,Under Verification,,No issues
+INST0086,Faculty Appointment Letters,2024-12-17,Rejected,2025-02-05,No issues
+INST0086,Lab Equipment List,2024-10-26,Submitted,2024-12-12,No issues
+INST0086,Library Holdings Report,2024-10-12,Resubmission Required,,No issues
+INST0086,Audited Financial Statements,2024-11-18,Submitted,2024-12-18,No issues
+INST0086,NAAC/NBA Accreditation Certificate,2024-02-22,Approved,2024-04-15,No issues
+INST0086,Fire Safety NOC,2024-01-11,Approved,2024-02-10,Requires resubmission
+INST0086,Hostel Approval Letter,2024-04-13,Under Verification,,No issues
+INST0086,Anti-Ragging Policy Document,2024-07-05,Rejected,2024-08-21,No issues
+INST0086,Grievance Redressal Policy,2024-09-20,Submitted,2024-11-10,Requires resubmission
+INST0086,UGC/AICTE Approval Letter,2024-10-07,Pending Review,2024-10-22,Requires resubmission
+INST0086,Minority Status Certificate,2024-02-09,Resubmission Required,2024-03-11,No issues
+INST0086,Annual Report,2024-06-18,Submitted,2024-08-02,No issues
+INST0087,Affiliation Certificate,2024-04-06,Approved,,Requires resubmission
+INST0087,Land Documents,2024-03-12,Under Verification,,Requires resubmission
+INST0087,Building Completion Certificate,2024-06-25,Rejected,2024-07-21,Requires resubmission
+INST0087,Faculty Appointment Letters,2024-04-16,Approved,2024-06-02,No issues
+INST0087,Lab Equipment List,2024-10-12,Submitted,2024-10-29,No issues
+INST0087,Library Holdings Report,2024-08-28,Resubmission Required,2024-10-20,No issues
+INST0087,Audited Financial Statements,2024-06-14,Approved,,No issues
+INST0087,NAAC/NBA Accreditation Certificate,2024-03-12,Resubmission Required,2024-04-02,No issues
+INST0087,Fire Safety NOC,2024-03-10,Resubmission Required,2024-05-07,No issues
+INST0087,Hostel Approval Letter,2024-05-19,Pending Review,2024-06-14,Requires resubmission
+INST0087,Anti-Ragging Policy Document,2024-04-13,Rejected,,No issues
+INST0087,Grievance Redressal Policy,2024-07-01,Under Verification,,No issues
+INST0087,UGC/AICTE Approval Letter,2024-09-25,Pending Review,2024-11-02,No issues
+INST0087,Minority Status Certificate,2024-04-29,Submitted,2024-06-27,No issues
+INST0087,Annual Report,2024-07-28,Under Verification,2024-09-22,No issues
+INST0088,Affiliation Certificate,2024-05-18,Under Verification,,No issues
+INST0088,Land Documents,2024-03-31,Rejected,,No issues
+INST0088,Building Completion Certificate,2024-11-28,Rejected,2025-01-08,No issues
+INST0088,Faculty Appointment Letters,2024-01-24,Pending Review,2024-03-04,No issues
+INST0088,Lab Equipment List,2024-06-22,Resubmission Required,2024-08-13,Requires resubmission
+INST0088,Library Holdings Report,2024-12-16,Pending Review,,No issues
+INST0088,Audited Financial Statements,2024-07-10,Approved,2024-09-03,No issues
+INST0088,NAAC/NBA Accreditation Certificate,2024-11-17,Approved,2025-01-11,No issues
+INST0088,Fire Safety NOC,2024-11-29,Submitted,2025-01-20,Requires resubmission
+INST0088,Hostel Approval Letter,2024-12-11,Rejected,2025-01-22,No issues
+INST0088,Anti-Ragging Policy Document,2024-10-09,Under Verification,2024-10-19,No issues
+INST0088,Grievance Redressal Policy,2024-01-17,Approved,2024-03-01,No issues
+INST0088,UGC/AICTE Approval Letter,2024-03-16,Resubmission Required,2024-03-22,No issues
+INST0088,Minority Status Certificate,2024-06-06,Rejected,,No issues
+INST0088,Annual Report,2024-04-08,Submitted,2024-04-14,No issues
+INST0089,Affiliation Certificate,2024-06-22,Under Verification,,No issues
+INST0089,Land Documents,2024-01-11,Approved,,No issues
+INST0089,Building Completion Certificate,2024-01-27,Rejected,2024-03-10,No issues
+INST0089,Faculty Appointment Letters,2024-06-28,Under Verification,2024-07-31,No issues
+INST0089,Lab Equipment List,2024-02-07,Approved,2024-03-07,No issues
+INST0089,Library Holdings Report,2024-01-26,Submitted,2024-02-02,No issues
+INST0089,Audited Financial Statements,2024-09-17,Submitted,2024-10-03,Requires resubmission
+INST0089,NAAC/NBA Accreditation Certificate,2024-10-17,Approved,2024-10-26,No issues
+INST0089,Fire Safety NOC,2024-07-23,Resubmission Required,,No issues
+INST0089,Hostel Approval Letter,2024-11-04,Resubmission Required,2024-11-13,No issues
+INST0089,Anti-Ragging Policy Document,2024-08-03,Approved,2024-08-23,No issues
+INST0089,Grievance Redressal Policy,2024-07-23,Submitted,2024-09-04,Requires resubmission
+INST0089,UGC/AICTE Approval Letter,2024-09-10,Under Verification,,Requires resubmission
+INST0089,Minority Status Certificate,2024-06-26,Approved,2024-08-01,No issues
+INST0089,Annual Report,2024-11-14,Submitted,,No issues
+INST0090,Affiliation Certificate,2024-10-31,Approved,2024-11-08,Requires resubmission
+INST0090,Land Documents,2024-11-06,Approved,2024-12-06,No issues
+INST0090,Building Completion Certificate,2024-09-01,Submitted,,Requires resubmission
+INST0090,Faculty Appointment Letters,2024-10-03,Submitted,2024-11-19,No issues
+INST0090,Lab Equipment List,2024-04-02,Rejected,2024-04-25,No issues
+INST0090,Library Holdings Report,2024-03-17,Submitted,2024-05-06,No issues
+INST0090,Audited Financial Statements,2024-01-18,Rejected,2024-02-23,No issues
+INST0090,NAAC/NBA Accreditation Certificate,2024-01-19,Pending Review,,No issues
+INST0090,Fire Safety NOC,2024-02-03,Approved,2024-02-11,No issues
+INST0090,Hostel Approval Letter,2024-12-06,Approved,,Requires resubmission
+INST0090,Anti-Ragging Policy Document,2024-08-09,Pending Review,2024-08-29,No issues
+INST0090,Grievance Redressal Policy,2024-01-12,Rejected,,No issues
+INST0090,UGC/AICTE Approval Letter,2024-08-15,Submitted,,No issues
+INST0090,Minority Status Certificate,2024-10-09,Submitted,2024-10-15,No issues
+INST0090,Annual Report,2024-11-12,Under Verification,,No issues
+INST0091,Affiliation Certificate,2024-02-24,Rejected,2024-03-05,No issues
+INST0091,Land Documents,2024-08-24,Approved,2024-09-11,No issues
+INST0091,Building Completion Certificate,2024-10-28,Pending Review,2024-12-02,No issues
+INST0091,Faculty Appointment Letters,2024-04-15,Resubmission Required,,No issues
+INST0091,Lab Equipment List,2024-09-12,Rejected,,No issues
+INST0091,Library Holdings Report,2024-12-12,Under Verification,2025-01-17,No issues
+INST0091,Audited Financial Statements,2024-02-06,Under Verification,2024-03-16,No issues
+INST0091,NAAC/NBA Accreditation Certificate,2024-03-26,Rejected,,Requires resubmission
+INST0091,Fire Safety NOC,2024-08-22,Submitted,2024-09-26,No issues
+INST0091,Hostel Approval Letter,2024-04-09,Under Verification,2024-05-02,No issues
+INST0091,Anti-Ragging Policy Document,2024-04-10,Rejected,,No issues
+INST0091,Grievance Redressal Policy,2024-12-29,Under Verification,,No issues
+INST0091,UGC/AICTE Approval Letter,2024-11-01,Pending Review,,No issues
+INST0091,Minority Status Certificate,2024-11-26,Pending Review,2024-12-02,No issues
+INST0091,Annual Report,2024-05-18,Resubmission Required,2024-07-16,No issues
+INST0092,Affiliation Certificate,2024-04-27,Pending Review,2024-05-10,Requires resubmission
+INST0092,Land Documents,2024-12-29,Resubmission Required,2025-02-24,No issues
+INST0092,Building Completion Certificate,2024-03-15,Rejected,,No issues
+INST0092,Faculty Appointment Letters,2024-01-15,Resubmission Required,,No issues
+INST0092,Lab Equipment List,2024-11-01,Under Verification,2024-11-10,Requires resubmission
+INST0092,Library Holdings Report,2024-01-09,Pending Review,,Requires resubmission
+INST0092,Audited Financial Statements,2024-05-25,Pending Review,,No issues
+INST0092,NAAC/NBA Accreditation Certificate,2024-12-02,Resubmission Required,2025-01-09,No issues
+INST0092,Fire Safety NOC,2024-03-07,Rejected,2024-03-23,No issues
+INST0092,Hostel Approval Letter,2024-12-02,Under Verification,2025-01-05,No issues
+INST0092,Anti-Ragging Policy Document,2024-06-06,Resubmission Required,2024-07-26,No issues
+INST0092,Grievance Redressal Policy,2024-09-18,Rejected,,Requires resubmission
+INST0092,UGC/AICTE Approval Letter,2024-12-23,Pending Review,2025-02-12,No issues
+INST0092,Minority Status Certificate,2024-01-24,Under Verification,,Requires resubmission
+INST0092,Annual Report,2024-12-28,Under Verification,,Requires resubmission
+INST0093,Affiliation Certificate,2024-06-10,Pending Review,2024-07-26,No issues
+INST0093,Land Documents,2024-02-11,Approved,,No issues
+INST0093,Building Completion Certificate,2024-08-07,Approved,,No issues
+INST0093,Faculty Appointment Letters,2024-11-04,Under Verification,2024-12-05,No issues
+INST0093,Lab Equipment List,2024-10-31,Approved,,Requires resubmission
+INST0093,Library Holdings Report,2024-08-13,Under Verification,2024-09-26,No issues
+INST0093,Audited Financial Statements,2024-12-24,Resubmission Required,,Requires resubmission
+INST0093,NAAC/NBA Accreditation Certificate,2024-05-11,Under Verification,,No issues
+INST0093,Fire Safety NOC,2024-01-07,Pending Review,2024-01-16,No issues
+INST0093,Hostel Approval Letter,2024-09-06,Under Verification,2024-10-28,No issues
+INST0093,Anti-Ragging Policy Document,2024-11-18,Rejected,2024-12-15,No issues
+INST0093,Grievance Redressal Policy,2024-10-16,Pending Review,2024-10-29,No issues
+INST0093,UGC/AICTE Approval Letter,2024-10-30,Submitted,,No issues
+INST0093,Minority Status Certificate,2024-04-17,Pending Review,2024-05-30,Requires resubmission
+INST0093,Annual Report,2024-07-09,Under Verification,2024-08-01,No issues
+INST0094,Affiliation Certificate,2024-07-24,Approved,,No issues
+INST0094,Land Documents,2024-01-22,Submitted,,No issues
+INST0094,Building Completion Certificate,2024-09-14,Resubmission Required,,Requires resubmission
+INST0094,Faculty Appointment Letters,2024-08-08,Submitted,2024-08-14,No issues
+INST0094,Lab Equipment List,2024-12-14,Under Verification,2025-01-21,No issues
+INST0094,Library Holdings Report,2024-12-22,Resubmission Required,2025-01-28,Requires resubmission
+INST0094,Audited Financial Statements,2024-04-13,Pending Review,2024-05-19,Requires resubmission
+INST0094,NAAC/NBA Accreditation Certificate,2024-10-15,Rejected,2024-11-20,Requires resubmission
+INST0094,Fire Safety NOC,2024-09-20,Submitted,2024-10-28,Requires resubmission
+INST0094,Hostel Approval Letter,2024-08-29,Resubmission Required,2024-10-25,No issues
+INST0094,Anti-Ragging Policy Document,2024-10-07,Resubmission Required,,Requires resubmission
+INST0094,Grievance Redressal Policy,2024-05-31,Pending Review,2024-06-26,No issues
+INST0094,UGC/AICTE Approval Letter,2024-10-21,Resubmission Required,2024-12-13,No issues
+INST0094,Minority Status Certificate,2024-11-05,Approved,2024-12-07,No issues
+INST0094,Annual Report,2024-08-23,Resubmission Required,2024-09-29,No issues
+INST0095,Affiliation Certificate,2024-08-08,Under Verification,,Requires resubmission
+INST0095,Land Documents,2024-07-23,Rejected,2024-08-17,Requires resubmission
+INST0095,Building Completion Certificate,2024-09-04,Submitted,2024-09-21,Requires resubmission
+INST0095,Faculty Appointment Letters,2024-08-26,Approved,,No issues
+INST0095,Lab Equipment List,2024-08-20,Approved,2024-09-05,Requires resubmission
+INST0095,Library Holdings Report,2024-06-25,Under Verification,2024-08-22,No issues
+INST0095,Audited Financial Statements,2024-08-05,Submitted,,Requires resubmission
+INST0095,NAAC/NBA Accreditation Certificate,2024-09-09,Pending Review,,No issues
+INST0095,Fire Safety NOC,2024-12-23,Under Verification,2024-12-31,Requires resubmission
+INST0095,Hostel Approval Letter,2024-01-22,Approved,2024-02-28,No issues
+INST0095,Anti-Ragging Policy Document,2024-04-12,Approved,2024-06-10,No issues
+INST0095,Grievance Redressal Policy,2024-03-30,Approved,2024-05-14,No issues
+INST0095,UGC/AICTE Approval Letter,2024-10-18,Submitted,2024-12-05,No issues
+INST0095,Minority Status Certificate,2024-04-02,Under Verification,,No issues
+INST0095,Annual Report,2024-08-10,Under Verification,2024-09-16,No issues
+INST0096,Affiliation Certificate,2024-12-22,Resubmission Required,2025-01-03,No issues
+INST0096,Land Documents,2024-11-28,Rejected,2025-01-16,No issues
+INST0096,Building Completion Certificate,2024-12-28,Rejected,,No issues
+INST0096,Faculty Appointment Letters,2024-12-10,Resubmission Required,2025-01-30,No issues
+INST0096,Lab Equipment List,2024-03-02,Approved,2024-04-12,No issues
+INST0096,Library Holdings Report,2024-02-21,Submitted,2024-04-11,No issues
+INST0096,Audited Financial Statements,2024-08-25,Under Verification,2024-10-16,No issues
+INST0096,NAAC/NBA Accreditation Certificate,2024-03-04,Approved,2024-04-06,No issues
+INST0096,Fire Safety NOC,2024-05-24,Resubmission Required,2024-06-05,No issues
+INST0096,Hostel Approval Letter,2024-12-14,Under Verification,2025-01-13,No issues
+INST0096,Anti-Ragging Policy Document,2024-03-19,Approved,,No issues
+INST0096,Grievance Redressal Policy,2024-04-05,Resubmission Required,2024-04-27,No issues
+INST0096,UGC/AICTE Approval Letter,2024-04-25,Resubmission Required,,No issues
+INST0096,Minority Status Certificate,2024-09-05,Approved,,No issues
+INST0096,Annual Report,2024-12-10,Approved,,Requires resubmission
+INST0097,Affiliation Certificate,2024-07-02,Under Verification,2024-08-28,No issues
+INST0097,Land Documents,2024-05-12,Resubmission Required,2024-06-14,No issues
+INST0097,Building Completion Certificate,2024-07-10,Under Verification,,Requires resubmission
+INST0097,Faculty Appointment Letters,2024-02-08,Approved,,No issues
+INST0097,Lab Equipment List,2024-04-13,Under Verification,2024-06-10,No issues
+INST0097,Library Holdings Report,2024-04-22,Resubmission Required,,No issues
+INST0097,Audited Financial Statements,2024-04-27,Pending Review,2024-05-04,Requires resubmission
+INST0097,NAAC/NBA Accreditation Certificate,2024-04-22,Under Verification,,No issues
+INST0097,Fire Safety NOC,2024-11-10,Under Verification,,No issues
+INST0097,Hostel Approval Letter,2024-02-14,Under Verification,2024-04-07,No issues
+INST0097,Anti-Ragging Policy Document,2024-06-08,Resubmission Required,2024-07-20,No issues
+INST0097,Grievance Redressal Policy,2024-07-08,Rejected,2024-08-17,No issues
+INST0097,UGC/AICTE Approval Letter,2024-12-25,Pending Review,2025-01-19,No issues
+INST0097,Minority Status Certificate,2024-06-29,Resubmission Required,2024-07-22,Requires resubmission
+INST0097,Annual Report,2024-08-27,Pending Review,2024-10-18,No issues
+INST0098,Affiliation Certificate,2024-06-25,Rejected,,No issues
+INST0098,Land Documents,2024-11-06,Under Verification,,No issues
+INST0098,Building Completion Certificate,2024-04-25,Approved,2024-05-24,No issues
+INST0098,Faculty Appointment Letters,2024-04-03,Approved,2024-04-14,No issues
+INST0098,Lab Equipment List,2024-11-24,Under Verification,,No issues
+INST0098,Library Holdings Report,2024-05-20,Rejected,2024-07-05,Requires resubmission
+INST0098,Audited Financial Statements,2024-03-20,Pending Review,2024-04-27,No issues
+INST0098,NAAC/NBA Accreditation Certificate,2024-05-07,Approved,2024-06-11,No issues
+INST0098,Fire Safety NOC,2024-11-08,Under Verification,,No issues
+INST0098,Hostel Approval Letter,2024-07-12,Rejected,2024-08-24,No issues
+INST0098,Anti-Ragging Policy Document,2024-05-03,Rejected,2024-06-14,No issues
+INST0098,Grievance Redressal Policy,2024-10-23,Resubmission Required,2024-11-20,Requires resubmission
+INST0098,UGC/AICTE Approval Letter,2024-03-11,Resubmission Required,2024-04-03,No issues
+INST0098,Minority Status Certificate,2024-12-28,Under Verification,2025-01-20,Requires resubmission
+INST0098,Annual Report,2024-04-22,Resubmission Required,2024-05-24,No issues
+INST0099,Affiliation Certificate,2024-06-01,Pending Review,2024-06-06,No issues
+INST0099,Land Documents,2024-01-10,Submitted,2024-02-16,No issues
+INST0099,Building Completion Certificate,2024-12-05,Pending Review,,No issues
+INST0099,Faculty Appointment Letters,2024-07-24,Submitted,,Requires resubmission
+INST0099,Lab Equipment List,2024-04-02,Approved,,No issues
+INST0099,Library Holdings Report,2024-03-26,Resubmission Required,2024-04-01,Requires resubmission
+INST0099,Audited Financial Statements,2024-06-12,Rejected,2024-07-07,No issues
+INST0099,NAAC/NBA Accreditation Certificate,2024-03-29,Under Verification,2024-05-11,No issues
+INST0099,Fire Safety NOC,2024-02-25,Resubmission Required,2024-03-21,No issues
+INST0099,Hostel Approval Letter,2024-09-28,Rejected,,No issues
+INST0099,Anti-Ragging Policy Document,2024-12-09,Submitted,2025-01-01,No issues
+INST0099,Grievance Redressal Policy,2024-03-26,Approved,,No issues
+INST0099,UGC/AICTE Approval Letter,2024-04-22,Rejected,2024-05-29,Requires resubmission
+INST0099,Minority Status Certificate,2024-11-29,Pending Review,2025-01-19,No issues
+INST0099,Annual Report,2024-04-03,Under Verification,2024-04-21,No issues
+INST0100,Affiliation Certificate,2024-10-22,Under Verification,2024-11-18,No issues
+INST0100,Land Documents,2024-07-03,Approved,2024-07-17,Requires resubmission
+INST0100,Building Completion Certificate,2024-12-21,Pending Review,2025-02-06,No issues
+INST0100,Faculty Appointment Letters,2024-08-24,Submitted,,Requires resubmission
+INST0100,Lab Equipment List,2024-01-22,Rejected,2024-02-20,No issues
+INST0100,Library Holdings Report,2024-02-20,Rejected,2024-04-02,No issues
+INST0100,Audited Financial Statements,2024-08-14,Under Verification,2024-10-03,No issues
+INST0100,NAAC/NBA Accreditation Certificate,2024-09-23,Pending Review,2024-11-16,No issues
+INST0100,Fire Safety NOC,2024-10-13,Submitted,2024-11-04,No issues
+INST0100,Hostel Approval Letter,2024-05-31,Rejected,2024-07-05,Requires resubmission
+INST0100,Anti-Ragging Policy Document,2024-07-06,Pending Review,2024-07-25,No issues
+INST0100,Grievance Redressal Policy,2024-07-16,Rejected,2024-07-31,No issues
+INST0100,UGC/AICTE Approval Letter,2024-05-17,Submitted,,No issues
+INST0100,Minority Status Certificate,2024-03-11,Approved,,No issues
+INST0100,Annual Report,2024-03-28,Approved,2024-04-21,No issues

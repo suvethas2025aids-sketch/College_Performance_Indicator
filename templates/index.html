@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI-based tracking and predictive approval system for UGC and AICTE academic compliance. Deep dive analytics, document sufficiency checks, and institutional performance indicators.">
+    <title>EduAI Rank & Compliance Tracker | UGC & AICTE Decision Support</title>
+    
+    <!-- Bootstrap Icons (Lightweight & responsive) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        
+        <!-- ── Left Sidebar Navigation ── -->
+        <aside class="sidebar">
+            <div class="logo-container">
+                <div class="logo-icon">Edu</div>
+                <div class="logo-text">
+                    <h2>EduAI Tracker</h2>
+                    <span>UGC & AICTE Support</span>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <a class="nav-item active" data-tab="dashboard" id="nav-dashboard">
+                    <i class="bi bi-layout-dashboard"></i>
+                    <span>Dashboard Home</span>
+                </a>
+                <a class="nav-item" data-tab="analytics" id="nav-analytics">
+                    <i class="bi bi-bank"></i>
+                    <span>Institute Analytics</span>
+                </a>
+                <a class="nav-item" data-tab="predictor" id="nav-predictor">
+                    <i class="bi bi-cpu"></i>
+                    <span>AI Approval Predictor</span>
+                </a>
+                <a class="nav-item" data-tab="documents" id="nav-documents">
+                    <i class="bi bi-shield-check"></i>
+                    <span>Document Checklist</span>
+                </a>
+                <a class="nav-item" data-tab="compare" id="nav-compare">
+                    <i class="bi bi-arrow-left-right"></i>
+                    <span>Compare Matrix</span>
+                </a>
+                <a class="nav-item" data-tab="reports" id="nav-reports">
+                    <i class="bi bi-file-earmark-bar-graph"></i>
+                    <span>Reports & Export</span>
+                </a>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <button class="theme-toggle-btn" id="theme-toggle">
+                    <i class="bi bi-moon-fill"></i>
+                    <span>Dark Mode</span>
+                </button>
+            </div>
+        </aside>
+        
+        <!-- ── Main Dashboard Content ── -->
+        <main class="main-panel">
+            
+            <!-- Top Control / Status Bar -->
+            <header class="top-bar">
+                <div class="header-info">
+                    <h1 id="panel-title">Dashboard Overview</h1>
+                    <p id="panel-desc">Real-time indicators and national education statistics database</p>
+                </div>
+                <div class="system-status">
+                    <div class="status-pill">
+                        <span class="status-indicator green"></span>
+                        <span>AI Engine: Active</span>
+                    </div>
+                    <div class="status-pill">
+                        <span class="status-indicator green"></span>
+                        <span>UGC/AICTE Rules: 2025/26</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- ── SECTION 1: DASHBOARD HOME OVERVIEW ── -->
+            <div class="dashboard-section active" id="section-dashboard">
+                
+                <!-- Quick KPI Summary Row -->
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Institutions Monitored</span>
+                            <span class="stat-value" id="stat-total-inst">0</span>
+                            <span class="stat-trend up">🟢 100% Coverage (2016-25)</span>
+                        </div>
+                        <div class="stat-icon-wrapper">
+                            <i class="bi bi-building"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Average Institutional Score</span>
+                            <span class="stat-value" id="stat-avg-score">0</span>
+                            <span class="stat-trend neutral">📊 National Median Quality</span>
+                        </div>
+                        <div class="stat-icon-wrapper">
+                            <i class="bi bi-graph-up-arrow"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Top Performing University</span>
+                            <span class="stat-value" id="stat-top-inst" style="font-size:1.15rem; font-weight:700;">Loading...</span>
+                            <span class="stat-trend up">⭐ Rank #1 Standard</span>
+                        </div>
+                        <div class="stat-icon-wrapper">
+                            <i class="bi bi-award"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- National Insights from AISHE Dataset Card -->
+                <div class="aishe-panel">
+                    <div style="display:flex; justify-content:space-between; align-items:center;">
+                        <h4 style="font-weight: 700; font-size:1.1rem; display:flex; align-items:center; gap:0.5rem;">
+                            <i class="bi bi-bookmark-star-fill" style="color:hsl(var(--accent));"></i>
+                            AISHE National Education Insights (Survey Highlights)
+                        </h4>
+                        <span class="badge-pill primary" style="font-size:0.7rem;">Official AISHE Summary Data</span>
+                    </div>
+                    <p style="font-size: 0.825rem; color: hsl(var(--muted-foreground)); margin-top: 0.5rem; line-height: 1.4;">
+                        Summary metrics compiled from the All India Survey on Higher Education (AISHE) report. Displays high-level growth and participation metrics in Indian Higher Education.
+                    </p>
+                    <div class="aishe-grid">
+                        <div class="aishe-kpi">
+                            <div class="aishe-kpi-val">45,473</div>
+                            <div class="aishe-kpi-lbl">Total Registered Colleges</div>
+                        </div>
+                        <div class="aishe-kpi">
+                            <div class="aishe-kpi-val">28.4%</div>
+                            <div class="aishe-kpi-lbl">Gross Enrollment Ratio (GER)</div>
+                        </div>
+                        <div class="aishe-kpi">
+                            <div class="aishe-kpi-val">25.6%</div>
+                            <div class="aishe-kpi-lbl">STEM Student Share</div>
+                        </div>
+                        <div class="aishe-kpi">
+                            <div class="aishe-kpi-val">1:18</div>
+                            <div class="aishe-kpi-lbl">Avg Pupil-Teacher Ratio</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Charts Row -->
+                <div class="layout-grid-3">
+                    <div class="card-glass" style="height: 320px;">
+                        <div class="card-title-container">
+                            <h3><i class="bi bi-bar-chart-steps"></i> Score Distribution</h3>
+                        </div>
+                        <div style="position: relative; height: calc(100% - 2.5rem);">
+                            <canvas id="chart-score-dist"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="card-glass" style="height: 320px;">
+                        <div class="card-title-container">
+                            <h3><i class="bi bi-activity"></i> Historical Quality Trajectory</h3>
+                        </div>
+                        <div style="position: relative; height: calc(100% - 2.5rem);">
+                            <canvas id="chart-yearly-trend"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="card-glass" style="height: 320px;">
+                        <div class="card-title-container">
+                            <h3><i class="bi bi-geo-alt"></i> State Distribution</h3>
+                        </div>
+                        <div style="position: relative; height: calc(100% - 2.5rem);">
+                            <canvas id="chart-state-analysis"></canvas>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Filter Bar -->
+                <div class="filter-bar card-glass">
+                    <div class="filter-bar-inner">
+                        <div class="filter-group">
+                            <label>Year</label>
+                            <select id="filter-year" class="filter-select"></select>
+                        </div>
+                        <div class="filter-group">
+                            <label>State</label>
+                            <select id="filter-state" class="filter-select">
+                                <option value="">All States</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Min Score</label>
+                            <input type="number" id="filter-min-score" class="filter-input" min="0" max="100" value="0" placeholder="0">
+                        </div>
+                        <div class="filter-group">
+                            <label>Sort By</label>
+                            <select id="filter-sort" class="filter-select">
+                                <option value="Rank">Rank</option>
+                                <option value="Score">Score</option>
+                                <option value="TLR">TLR</option>
+                                <option value="RPC">RPC</option>
+                                <option value="GO">GO</option>
+                                <option value="OI">OI</option>
+                                <option value="PERCEPTION">Perception</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Order</label>
+                            <select id="filter-order" class="filter-select">
+                                <option value="asc">Ascending</option>
+                                <option value="desc">Descending</option>
+                            </select>
+                        </div>
+                        <button class="btn-action" id="btn-apply-filters" style="align-self:flex-end;">
+                            <i class="bi bi-funnel-fill"></i> Apply
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Top 10 Table Board -->
+                <div class="card-glass">
+                    <div class="card-title-container">
+                        <h3><i class="bi bi-list-stars"></i> Top performing Institutions (Latest Academic Year)</h3>
+                        <span style="font-size:0.8rem; color:hsl(var(--muted-foreground));">Click any row for complete deep-dive AI analysis</span>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <th>Rank</th>
+                                    <th>Institute Details</th>
+                                    <th style="text-align:center;">TLR</th>
+                                    <th style="text-align:center;">RPC</th>
+                                    <th style="text-align:center;">GO</th>
+                                    <th style="text-align:center;">OI</th>
+                                    <th style="text-align:center;">Perception</th>
+                                    <th>Score</th>
+                                    <th>AI Status recommendation</th>
+                                </tr>
+                            </thead>
+                            <tbody id="top-inst-tbody">
+                                <!-- Loaded dynamically via dashboard.js -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SECTION 2: INSTITUTION DEEP DIVE ANALYTICS ── -->
+            <div class="dashboard-section" id="section-analytics">
+                
+                <!-- Search bar input -->
+                <div class="search-bar-container">
+                    <div class="search-input-wrapper">
+                        <i class="bi bi-search"></i>
+                        <input type="text" class="search-input" id="inst-search-input" placeholder="Type Institute Name, ID, State or City to start auditing...">
+                        <div class="autocomplete-suggestions" id="search-suggestions"></div>
+                    </div>
+                </div>
+
+                <!-- Unselected Alert Placeholder -->
+                <div class="card-glass" id="analytics-initial-state" style="text-align: center; padding: 4rem 2rem;">
+                    <i class="bi bi-search" style="font-size: 3rem; color: hsl(var(--primary)); opacity:0.6;"></i>
+                    <h3 style="margin-top: 1rem;">Select an Institution to start deep-dive audit</h3>
+                    <p style="color: hsl(var(--muted-foreground)); font-size: 0.9rem; margin-top: 0.5rem; max-width: 480px; margin-left: auto; margin-right: auto;">
+                        Use the search bar above to query UGC/AICTE database records. Review institutional quality profiles, historical trend matrices, document compliance metrics, and download audit reports.
+                    </p>
+                </div>
+
+                <!-- Profile Audits view (Fills dynamically) -->
+                <div class="dashboard-section" id="analytics-profile-view" style="display:none; flex-direction:column; gap:2rem;">
+                    
+                    <div class="card-glass" style="padding: 2rem;">
+                        <div style="display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:1.5rem;">
+                            <div>
+                                <h2 id="detail-name" style="font-size:1.5rem; font-weight:800;">Indian Institute of Technology</h2>
+                                <p style="color: hsl(var(--muted-foreground)); font-size:0.9rem; display:flex; gap:1rem; margin-top:0.25rem;">
+                                    <span><i class="bi bi-fingerprint"></i> ID: <strong id="detail-id">IIT-123</strong></span>
+                                    <span><i class="bi bi-geo-alt"></i> Location: <strong id="detail-location">Roorkee, Uttarakhand</strong></span>
+                                </p>
+                            </div>
+                            
+                            <div style="display:flex; gap:1rem;">
+                                <button class="btn-action-outline" id="btn-print-report">
+                                    <i class="bi bi-printer"></i>
+                                    <span>Print Executive Audit Report</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Quality KPIs -->
+                        <div class="kpi-row" style="margin-top: 2rem;">
+                            <div class="kpi-item">
+                                <span class="kpi-val" id="detail-score">0.00</span>
+                                <span class="kpi-lbl">Quality Score</span>
+                            </div>
+                            <div class="kpi-item">
+                                <span class="kpi-val" id="detail-rank">#0</span>
+                                <span class="kpi-lbl">National Ranking</span>
+                            </div>
+                            <div class="kpi-item">
+                                <span class="kpi-val" id="detail-growth-rate">0%</span>
+                                <span class="kpi-lbl">YoY Quality Trend</span>
+                            </div>
+                        </div>
+
+                        <div style="margin-top: 1.5rem; display:flex; align-items:center; gap:1rem;">
+                            <span style="font-weight:700; font-size:0.9rem;">AI Decision Engine:</span>
+                            <span class="badge-pill success" id="detail-rec">Strongly Recommended</span>
+                            <span style="font-size:0.8rem; color:hsl(var(--muted-foreground));">
+                                (Computed in real-time based on 10 years of institutional historical parameters & document checklists)
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Charts Visualizing Strengths and Trends -->
+                    <div class="layout-grid-2">
+                        <div class="card-glass" style="height: 380px;">
+                            <div class="card-title-container">
+                                <h3><i class="bi bi-radar"></i> Quality metric profile (Radar analysis)</h3>
+                            </div>
+                            <div style="position: relative; height: calc(100% - 2.5rem);">
+                                <canvas id="chart-analytics-radar"></canvas>
+                            </div>
+                        </div>
+
+                        <div class="card-glass" style="height: 380px;">
+                            <div class="card-title-container">
+                                <h3><i class="bi bi-graph-up"></i> YoY historical growth (2016-2025)</h3>
+                            </div>
+                            <div style="position: relative; height: calc(100% - 2.5rem);">
+                                <canvas id="chart-analytics-trend"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- SWOT Deficit Checklist -->
+                    <div class="card-glass">
+                        <div class="card-title-container">
+                            <h3 style="color: hsl(var(--warning-foreground));"><i class="bi bi-shield-exclamation"></i> AI SWOT Gap audit & recommendations</h3>
+                            <span style="font-size:0.8rem; color:hsl(var(--muted-foreground));">Mandatory improvement plans for regulatory compliance approval</span>
+                        </div>
+                        <p style="font-size:0.825rem; color:hsl(var(--muted-foreground)); margin-bottom:1.25rem;">
+                            The checklist highlights critical performance domains where the institution falls below the target standard score of <strong>70.0</strong>. The UGC & AICTE decision engines recommend targeting these exact margins.
+                        </p>
+                        <div id="audit-improvement-checklist">
+                            <!-- Injected dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SECTION 3: AI APPROVAL PREDICTOR ── -->
+            <div class="dashboard-section" id="section-predictor">
+                <div class="layout-grid-2">
+                    
+                    <!-- Sliders controls card -->
+                    <div class="card-glass">
+                        <div class="card-title-container">
+                            <h3><i class="bi bi-sliders2"></i> Score simulator (What-If analysis)</h3>
+                        </div>
+                        <p style="font-size:0.825rem; color:hsl(var(--muted-foreground)); margin-bottom:1.5rem;">
+                            Simulate institutional quality metrics to compute instant approval recommendations. Drag the parameters to run AI evaluation models.
+                        </p>
+                        
+                        <div class="slider-group">
+                            <div class="slider-control">
+                                <div class="slider-label-row">
+                                    <span>Teaching, Learning & Resources (TLR)</span>
+                                    <span class="slider-metric-val"><span id="sim-val-TLR">70</span>/100</span>
+                                </div>
+                                <input type="range" class="custom-slider" id="sim-TLR" min="0" max="100" value="70">
+                            </div>
+
+                            <div class="slider-control">
+                                <div class="slider-label-row">
+                                    <span>Research & Professional Practice (RPC)</span>
+                                    <span class="slider-metric-val"><span id="sim-val-RPC">65</span>/100</span>
+                                </div>
+                                <input type="range" class="custom-slider" id="sim-RPC" min="0" max="100" value="65">
+                            </div>
+
+                            <div class="slider-control">
+                                <div class="slider-label-row">
+                                    <span>Graduation Outcomes (GO)</span>
+                                    <span class="slider-metric-val"><span id="sim-val-GO">75</span>/100</span>
+                                </div>
+                                <input type="range" class="custom-slider" id="sim-GO" min="0" max="100" value="75">
+                            </div>
+
+                            <div class="slider-control">
+                                <div class="slider-label-row">
+                                    <span>Outreach & Inclusivity (OI)</span>
+                                    <span class="slider-metric-val"><span id="sim-val-OI">60</span>/100</span>
+                                </div>
+                                <input type="range" class="custom-slider" id="sim-OI" min="0" max="100" value="60">
+                            </div>
+
+                            <div class="slider-control">
+                                <div class="slider-label-row">
+                                    <span>Peer Perception (PERCEPTION)</span>
+                                    <span class="slider-metric-val"><span id="sim-val-PERCEPTION">70</span>/100</span>
+                                </div>
+                                <input type="range" class="custom-slider" id="sim-PERCEPTION" min="0" max="100" value="70">
+                            </div>
+                        </div>
+                        
+                        <div style="border-top: 1px solid hsl(var(--border)); padding-top:1.5rem; display:flex; justify-content:center;">
+                            <button class="btn-action" onclick="triggerAIPrediction()">
+                                <i class="bi bi-arrow-repeat"></i>
+                                <span>Run AI Predictor Model</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Predictor Outputs Card -->
+                    <div class="card-glass" style="display:flex; flex-direction:column; justify-content:space-between; gap:1.5rem;">
+                        <div>
+                            <div class="card-title-container">
+                                <h3><i class="bi bi-calculator"></i> Predicted Evaluation</h3>
+                            </div>
+                            
+                            <div class="kpi-row" style="margin-top:1.5rem; margin-bottom:1.5rem;">
+                                <div class="kpi-item" style="padding:1rem;">
+                                    <span class="kpi-val" id="sim-pred-score">N/A</span>
+                                    <span class="kpi-lbl" style="font-size:0.7rem;">Predicted Score</span>
+                                </div>
+                                <div class="kpi-item" style="padding:1rem;">
+                                    <span class="kpi-val" id="sim-overall-score">N/A</span>
+                                    <span class="kpi-lbl" style="font-size:0.7rem;">Weighted Overall</span>
+                                </div>
+                            </div>
+
+                            <div style="display:flex; align-items:center; gap:0.75rem; background-color:hsl(var(--secondary) / 0.3); padding:1rem; border-radius:var(--radius); border:1px solid hsl(var(--border));">
+                                <span style="font-weight:700; font-size:0.85rem;">Status Recommendation:</span>
+                                <span class="badge-pill primary" id="sim-rec-badge">Loading simulation...</span>
+                            </div>
+                        </div>
+
+                        <!-- Feature Importance chart container -->
+                        <div style="flex-grow:1; min-height:180px;">
+                            <h4 style="font-size:0.875rem; font-weight:700; margin-bottom:0.75rem; color:hsl(var(--muted-foreground));">
+                                <i class="bi bi-pie-chart-fill"></i> AI Evaluation Weights (Feature Importance)
+                            </h4>
+                            <div style="position: relative; height: 160px;">
+                                <canvas id="chart-feature-importance"></canvas>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SECTION 4: REGULATORY DOCUMENT CHECKER ── -->
+            <div class="dashboard-section" id="section-documents">
+                
+                <div class="compliance-checker-container">
+                    
+                    <!-- Checklist card -->
+                    <div class="card-glass">
+                        <div class="card-title-container">
+                            <h3><i class="bi bi-folder-check"></i> UGC & AICTE required academic documents</h3>
+                        </div>
+                        <p style="font-size:0.825rem; color:hsl(var(--muted-foreground)); margin-bottom:1.25rem;">
+                            Check off mandatory credentials to analyze structural compliance. Standard UGC/AICTE approval processes require a minimum document sufficiency of <strong>80%</strong>.
+                        </p>
+                        
+                        <!-- Drag and drop uploader mockup -->
+                        <div class="upload-dropzone" id="doc-dropzone">
+                            <i class="bi bi-cloud-arrow-up-fill"></i>
+                            <h4>Drag & Drop Academic Dossier Files Here</h4>
+                            <p>Accepted formats: PDF, DOCX, ZIP. AI will extract names & auto-check folders.</p>
+                            <input type="file" id="mock-file-picker" multiple style="display:none;">
+                        </div>
+
+                        <!-- Documents checkboxes list -->
+                        <div class="document-checklist" id="checklist-container">
+                            <!-- Injected dynamically via dashboard.js -->
+                        </div>
+                    </div>
+
+                    <!-- Circular sufficiency gauge meter card -->
+                    <div class="card-glass" style="display:flex; flex-direction:column; justify-content:center; gap:2rem;">
+                        <div class="meter-wrapper">
+                            <div class="card-title-container" style="margin-bottom:0; width:100%; justify-content:center;">
+                                <h3>Document Sufficiency Index</h3>
+                            </div>
+                            
+                            <!-- Gauge SVG -->
+                            <div style="position:relative; width:150px; height:150px;">
+                                <svg width="150" height="150" class="radial-progress-svg">
+                                    <circle cx="75" cy="75" r="50" class="circle-bg"/>
+                                    <!-- Dasharray = 2 * PI * R = 314.159 -->
+                                    <circle cx="75" cy="75" r="50" class="circle-progress" id="gauge-circle" 
+                                            stroke-dasharray="314.159" stroke-dashoffset="314.159"/>
+                                </svg>
+                                <div style="position:absolute; top:50%; left:50%; transform:translate(-50%, -50%); display:flex; flex-direction:column; align-items:center;">
+                                    <span class="percentage-text-holder" id="gauge-pct-text">0%</span>
+                                </div>
+                            </div>
+                            
+                            <div>
+                                <div class="compliance-status-label" id="compliance-status-lbl">Insufficient</div>
+                                <p style="font-size:0.8rem; color:hsl(var(--muted-foreground)); max-width:240px; margin-top:0.5rem; line-height:1.4;" id="compliance-feedback-text">
+                                    Document count below threshold.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Missing Document Panel -->
+                        <div style="background-color:hsl(var(--secondary) / 0.15); border:1px solid hsl(var(--border)); border-radius:var(--radius); padding:1.25rem;">
+                            <h4 style="font-size:0.875rem; font-weight:700; margin-bottom:0.75rem;"><i class="bi bi-exclamation-triangle"></i> Dossier Audit Log</h4>
+                            <ul id="missing-docs-list" style="padding-left: 1.25rem; display:flex; flex-direction:column; gap:0.4rem;">
+                                <!-- Injected dynamically -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SECTION 5: REPORTS & EXPORT ── -->
+            <div class="dashboard-section" id="section-reports">
+
+                <!-- Export Controls -->
+                <div class="card-glass">
+                    <div class="card-title-container">
+                        <h3><i class="bi bi-sliders2"></i> Report Filters</h3>
+                    </div>
+                    <div class="filter-bar-inner">
+                        <div class="filter-group">
+                            <label>Year</label>
+                            <select id="rpt-year" class="filter-select"></select>
+                        </div>
+                        <div class="filter-group">
+                            <label>State</label>
+                            <select id="rpt-state" class="filter-select">
+                                <option value="">All States</option>
+                            </select>
+                        </div>
+                        <div class="filter-group">
+                            <label>Min Score</label>
+                            <input type="number" id="rpt-min-score" class="filter-input" min="0" max="100" value="0" placeholder="0">
+                        </div>
+                        <div class="filter-group">
+                            <label>Recommendation</label>
+                            <select id="rpt-rec" class="filter-select">
+                                <option value="">All</option>
+                                <option value="strongly">Strongly Recommended</option>
+                                <option value="recommended">Recommended</option>
+                                <option value="conditional">Conditional</option>
+                                <option value="not recommended">Not Recommended</option>
+                            </select>
+                        </div>
+                        <button class="btn-action" id="btn-load-report">
+                            <i class="bi bi-search"></i> Load Report
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Export Buttons -->
+                <div class="export-btn-row">
+                    <button class="export-btn excel" id="btn-export-excel">
+                        <i class="bi bi-file-earmark-excel-fill"></i>
+                        <span>Export Excel (.xlsx)</span>
+                    </button>
+                    <button class="export-btn csv" id="btn-export-csv">
+                        <i class="bi bi-filetype-csv"></i>
+                        <span>Export CSV</span>
+                    </button>
+                    <button class="export-btn pdf" id="btn-export-pdf">
+                        <i class="bi bi-file-earmark-pdf-fill"></i>
+                        <span>Export PDF Report</span>
+                    </button>
+                </div>
+
+                <!-- Report Summary KPIs -->
+                <div class="stats-grid" id="rpt-kpi-row" style="display:none;">
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Total Institutions</span>
+                            <span class="stat-value" id="rpt-total">0</span>
+                        </div>
+                        <div class="stat-icon-wrapper"><i class="bi bi-building"></i></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Avg NIRF Score</span>
+                            <span class="stat-value" id="rpt-avg">0</span>
+                        </div>
+                        <div class="stat-icon-wrapper"><i class="bi bi-graph-up"></i></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Strongly Recommended</span>
+                            <span class="stat-value" id="rpt-strong">0</span>
+                        </div>
+                        <div class="stat-icon-wrapper"><i class="bi bi-patch-check-fill"></i></div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-info">
+                            <span class="stat-label">Need Improvement</span>
+                            <span class="stat-value" id="rpt-improve">0</span>
+                        </div>
+                        <div class="stat-icon-wrapper"><i class="bi bi-exclamation-triangle"></i></div>
+                    </div>
+                </div>
+
+                <!-- Report Table -->
+                <div class="card-glass" id="rpt-table-card" style="display:none;">
+                    <div class="card-title-container">
+                        <h3><i class="bi bi-table"></i> Filtered Institution Report</h3>
+                        <span id="rpt-count-label" style="font-size:0.8rem;color:hsl(var(--muted-foreground));"></span>
+                    </div>
+                    <div class="table-responsive">
+                        <table class="custom-table">
+                            <thead>
+                                <tr>
+                                    <th>Rank</th><th>Institution</th><th>Location</th>
+                                    <th>Score</th><th>TLR</th><th>RPC</th><th>GO</th><th>OI</th><th>Perception</th>
+                                    <th>Overall</th><th>Recommendation</th>
+                                </tr>
+                            </thead>
+                            <tbody id="rpt-tbody"></tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ── SECTION 6: COMPARE SYSTEM MATRIX ── -->
+            <div class="dashboard-section" id="section-compare">
+                
+                <!-- Dropdown selectors -->
+                <div class="card-glass">
+                    <div class="card-title-container">
+                        <h3><i class="bi bi-arrow-left-right"></i> Multi-Institution benchmarking</h3>
+                    </div>
+                    <p style="font-size:0.825rem; color:hsl(var(--muted-foreground)); margin-bottom:1.5rem;">
+                        Select two academic institutions to run side-by-side performance audits and score profile overlays.
+                    </p>
+                    <div class="compare-selectors-grid">
+                        <div>
+                            <label style="display:block; font-size:0.8rem; font-weight:700; color:hsl(var(--muted-foreground)); margin-bottom:0.5rem; text-transform:uppercase;">Primary Institution</label>
+                            <select class="compare-select" id="comp-select-1">
+                                <!-- Options loaded dynamically -->
+                            </select>
+                        </div>
+                        <div>
+                            <label style="display:block; font-size:0.8rem; font-weight:700; color:hsl(var(--muted-foreground)); margin-bottom:0.5rem; text-transform:uppercase;">Benchmark Institution</label>
+                            <select class="compare-select" id="comp-select-2">
+                                <!-- Options loaded dynamically -->
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unselected State Compare Alert -->
+                <div class="card-glass" id="compare-initial-state" style="text-align: center; padding: 4rem 2rem;">
+                    <i class="bi bi-arrow-left-right" style="font-size: 3rem; color: hsl(var(--primary)); opacity:0.6;"></i>
+                    <h3 style="margin-top: 1rem;">Select both institutions to overlay profiles</h3>
+                    <p style="color: hsl(var(--muted-foreground)); font-size: 0.9rem; margin-top: 0.5rem;">
+                        Choose two universities in the dropdown selectors above to execute comparative benchmarking.
+                    </p>
+                </div>
+
+                <!-- Comparison grid (Injected dynamically) -->
+                <div id="compare-results-view" style="display:none; flex-direction:column; gap:2rem;">
+                    <div class="comparison-results-grid">
+                        
+                        <div class="compare-header-card">
+                            <i class="bi bi-mortarboard-fill" style="font-size: 1.5rem; color: hsl(var(--primary));"></i>
+                            <div class="compare-header-name" id="compare-name-1">University A</div>
+                            <div class="compare-header-id" id="compare-id-1">ID: A</div>
+                        </div>
+
+                        <div class="compare-header-card">
+                            <i class="bi bi-mortarboard-fill" style="font-size: 1.5rem; color: hsl(var(--accent));"></i>
+                            <div class="compare-header-name" id="compare-name-2">University B</div>
+                            <div class="compare-header-id" id="compare-id-2">ID: B</div>
+                        </div>
+                    </div>
+
+                    <!-- Comparison bar chart overlay -->
+                    <div class="layout-grid-2">
+                        <div class="card-glass" style="height: 380px;">
+                            <div class="card-title-container">
+                                <h3><i class="bi bi-bar-chart"></i> Metric profile overlay</h3>
+                            </div>
+                            <div style="position: relative; height: calc(100% - 2.5rem);">
+                                <canvas id="chart-comparison-bar"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Benchmark Matrix Table -->
+                        <div class="card-glass" style="display:flex; flex-direction:column; justify-content:space-between;">
+                            <div>
+                                <div class="card-title-container">
+                                    <h3><i class="bi bi-grid-3x3-gap"></i> Quality benchmarks matrix</h3>
+                                </div>
+                                <div class="table-responsive" style="margin-top: 1rem;">
+                                    <table class="custom-table">
+                                        <thead>
+                                            <tr>
+                                                <th>Evaluation parameter</th>
+                                                <th style="text-align:center;">Primary</th>
+                                                <th style="text-align:center;">Benchmark</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="compare-matrix-tbody">
+                                            <!-- Injected dynamically -->
+                                        </tbody>
+                                    </table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Chart.js and custom logic initialization -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="/static/dashboard.js"></script>
+</body>
+</html>

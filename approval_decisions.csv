@@ -1,0 +1,101 @@
+Institute_ID,Decision_Date,NIRF_Score,Document_Compliance_%,Approval_Score,Decision,Recommendation,Reviewer_Comments,Appeal_Status
+INST0001,2023-05-13,39.74,43.93,41.42,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0002,2023-05-28,58.72,60.8,59.55,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0003,2024-02-08,34.73,95.96,59.22,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0004,2024-03-28,52.47,88.46,66.86,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,Pending
+INST0005,2024-12-17,67.14,76.45,70.86,Approved,Recommended for Approval,Needs improvement in research,None
+INST0006,2024-05-11,64.29,79.33,70.31,Approved,Recommended for Approval,Standard approval,None
+INST0007,2024-07-19,63.61,71.77,66.87,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0008,2023-07-06,65.33,44.36,56.94,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0009,2024-03-01,48.43,57.03,51.87,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0010,2023-05-10,53.11,88.53,67.28,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0011,2024-06-17,30.25,53.63,39.61,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,Pending
+INST0012,2023-12-22,90.44,72.71,83.35,Approved,Recommended for Approval,Needs improvement in research,None
+INST0013,2023-05-26,62.38,66.32,63.96,Conditional,Conditional Approval – Requires Improvement,Standard approval,Pending
+INST0014,2024-09-29,56.98,45.36,52.33,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0015,2024-05-01,68.43,93.21,78.34,Approved,Recommended for Approval,Standard approval,None
+INST0016,2024-07-27,68.74,45.38,59.4,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0017,2024-11-30,85.75,68.45,78.83,Approved,Recommended for Approval,Needs improvement in research,Approved
+INST0018,2024-10-05,52.4,49.66,51.3,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0019,2023-06-25,87.75,66.51,79.26,Approved,Recommended for Approval,Needs improvement in research,None
+INST0020,2024-09-28,67.06,91.71,76.92,Approved,Recommended for Approval,Standard approval,Pending
+INST0021,2024-03-16,58.2,84.86,68.86,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0022,2024-07-21,63.69,75.24,68.31,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0023,2023-07-10,84.4,74.34,80.37,Approved,Recommended for Approval,Needs improvement in research,None
+INST0024,2023-10-14,68.88,76.11,71.77,Approved,Recommended for Approval,Standard approval,None
+INST0025,2024-06-03,66.39,71.21,68.31,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0026,2024-04-14,86.55,78.17,83.2,Approved,Recommended for Approval,Standard approval,Pending
+INST0027,2024-09-30,40.2,40.9,40.48,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0028,2023-03-06,53.08,68.91,59.41,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0029,2024-06-29,56.0,86.7,68.28,Conditional,Conditional Approval – Requires Improvement,Standard approval,Pending
+INST0030,2024-11-24,65.79,89.55,75.29,Approved,Recommended for Approval,Needs improvement in research,None
+INST0031,2024-06-23,74.74,55.59,67.08,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0032,2024-10-12,36.37,71.61,50.47,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0033,2024-08-15,64.8,87.3,73.8,Approved,Recommended for Approval,Standard approval,None
+INST0034,2024-12-09,51.69,58.99,54.61,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0035,2023-05-10,73.32,88.45,79.38,Approved,Recommended for Approval,Needs improvement in research,None
+INST0036,2023-09-22,90.61,91.57,91.0,Approved,Strongly Recommended for Approval,Standard approval,Pending
+INST0037,2023-10-05,90.59,86.21,88.84,Approved,Strongly Recommended for Approval,Needs improvement in research,Pending
+INST0038,2024-12-16,42.82,52.81,46.82,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0039,2024-06-03,85.44,63.26,76.57,Approved,Recommended for Approval,Standard approval,None
+INST0040,2023-05-19,55.37,46.37,51.77,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,Approved
+INST0041,2023-12-20,89.46,50.02,73.68,Approved,Recommended for Approval,Needs improvement in research,Approved
+INST0042,2023-03-09,42.59,64.98,51.54,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0043,2023-12-25,85.58,65.92,77.71,Approved,Recommended for Approval,Standard approval,None
+INST0044,2024-02-18,31.26,59.62,42.6,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0045,2023-12-11,54.07,53.57,53.87,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0046,2024-06-08,64.6,58.2,62.04,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0047,2024-11-11,39.9,55.84,46.27,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0048,2023-10-24,52.11,91.36,67.81,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0049,2024-02-25,61.57,82.25,69.84,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0050,2023-05-18,50.91,67.93,57.72,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,Approved
+INST0051,2024-11-05,36.91,90.52,58.35,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0052,2023-08-27,88.55,95.8,91.45,Approved,Strongly Recommended for Approval,Standard approval,None
+INST0053,2023-07-05,37.26,46.92,41.12,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0054,2023-05-16,44.93,51.97,47.75,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0055,2024-10-15,33.4,53.86,41.59,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0056,2023-05-19,57.04,98.67,73.7,Approved,Recommended for Approval,Standard approval,None
+INST0057,2023-01-04,54.67,85.3,66.93,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0058,2023-08-01,56.78,96.06,72.49,Approved,Recommended for Approval,Standard approval,Pending
+INST0059,2024-05-30,65.71,79.37,71.18,Approved,Recommended for Approval,Standard approval,None
+INST0060,2024-07-04,71.48,59.23,66.58,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0061,2024-03-17,91.6,68.51,82.36,Approved,Recommended for Approval,Standard approval,None
+INST0062,2024-12-13,79.22,58.34,70.87,Approved,Recommended for Approval,Standard approval,None
+INST0063,2023-06-01,33.05,73.98,49.42,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0064,2024-03-25,87.36,41.21,68.9,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,Approved
+INST0065,2024-08-18,36.05,68.09,48.87,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0066,2024-07-14,74.02,82.16,77.28,Approved,Recommended for Approval,Standard approval,None
+INST0067,2023-09-12,91.99,78.53,86.61,Approved,Strongly Recommended for Approval,Needs improvement in research,None
+INST0068,2024-04-07,88.68,91.03,89.62,Approved,Strongly Recommended for Approval,Needs improvement in research,None
+INST0069,2023-09-06,69.11,43.64,58.92,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0070,2023-03-29,78.66,89.68,83.07,Approved,Recommended for Approval,Needs improvement in research,None
+INST0071,2024-07-11,64.88,96.09,77.36,Approved,Recommended for Approval,Needs improvement in research,None
+INST0072,2024-06-03,87.03,42.42,69.19,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0073,2024-10-23,91.55,54.44,76.71,Approved,Recommended for Approval,Standard approval,None
+INST0074,2023-12-04,88.26,64.27,78.66,Approved,Recommended for Approval,Standard approval,None
+INST0075,2024-09-16,70.4,42.33,59.17,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0076,2023-04-21,55.17,60.77,57.41,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0077,2023-05-02,43.54,55.03,48.13,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,None
+INST0078,2024-02-04,76.09,41.26,62.16,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0079,2024-07-03,53.17,84.86,65.84,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0080,2024-09-12,85.82,82.03,84.3,Approved,Recommended for Approval,Needs improvement in research,None
+INST0081,2024-10-01,70.1,40.17,58.13,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0082,2024-10-13,71.35,67.25,69.71,Conditional,Conditional Approval – Requires Improvement,Standard approval,Rejected
+INST0083,2024-06-20,39.99,91.78,60.7,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0084,2024-12-02,71.99,49.04,62.81,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0085,2023-07-28,81.03,87.72,83.7,Approved,Recommended for Approval,Needs improvement in research,Pending
+INST0086,2023-10-06,64.27,95.79,76.88,Approved,Recommended for Approval,Needs improvement in research,None
+INST0087,2023-09-14,87.71,67.31,79.55,Approved,Recommended for Approval,Needs improvement in research,None
+INST0088,2024-04-08,30.99,57.02,41.4,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0089,2024-02-22,69.06,42.06,58.26,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,Approved
+INST0090,2024-06-18,63.91,40.8,54.67,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0091,2024-01-19,62.74,50.96,58.03,Rejected,Not Recommended – Significant Improvements Required,Standard approval,Pending
+INST0092,2023-07-11,67.12,40.54,56.49,Rejected,Not Recommended – Significant Improvements Required,Standard approval,None
+INST0093,2024-10-25,61.47,78.89,68.44,Conditional,Conditional Approval – Requires Improvement,Standard approval,None
+INST0094,2024-02-15,48.4,42.28,45.95,Rejected,Not Recommended – Significant Improvements Required,Needs improvement in research,Approved
+INST0095,2024-03-03,74.8,47.63,63.93,Conditional,Conditional Approval – Requires Improvement,Needs improvement in research,None
+INST0096,2024-08-04,84.49,79.25,82.4,Approved,Recommended for Approval,Needs improvement in research,None
+INST0097,2023-10-03,92.34,76.8,86.12,Approved,Strongly Recommended for Approval,Needs improvement in research,None
+INST0098,2023-09-10,73.17,71.68,72.57,Approved,Recommended for Approval,Needs improvement in research,None
+INST0099,2024-04-07,89.69,64.48,79.61,Approved,Recommended for Approval,Needs improvement in research,None
+INST0100,2024-01-16,50.22,59.61,53.98,Rejected,Not Recommended – Significant Improvements Required,Standard approval,Approved

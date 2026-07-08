@@ -1,0 +1,18 @@
+Loaded 1000 NIRF records across 10 years.
+Traceback (most recent call last):
+  File "d:\COE PROJECT\app.py", line 86, in load_data
+    print(f"\u2705 Loaded {len(institutions_df)} institution records")
+  File "C:\Users\KEERTHANA\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2705' in position 0: character maps to <undefined>
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "d:\COE PROJECT\app.py", line 748, in <module>
+    load_data()
+  File "d:\COE PROJECT\app.py", line 88, in load_data
+    print(f"\u26a0\ufe0f Error loading institutions_data.csv: {e}")
+  File "C:\Users\KEERTHANA\AppData\Local\Programs\Python\Python310\lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 0-1: character maps to <undefined>

@@ -1,0 +1,40 @@
+
+NIRF Ranking 2016.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2016.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2017.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2017.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2018.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2018.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2019.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2019.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2020.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2020.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2021.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2021.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2023.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2023.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2024.csv: (100, 28), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2024.csv: (100, 28), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2025.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF Ranking 2025.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF ranking 2022.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']
+
+NIRF ranking 2022.csv: (100, 11), cols=['Institute ID', 'Institute Name', 'TLR', 'RPC', 'GO', 'OI', 'PERCEPTION', 'City', 'State', 'Score', 'Rank']

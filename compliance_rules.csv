@@ -1,0 +1,6 @@
+Rule_ID,Category,Minimum_NIRF_Score,Minimum_Approval_Rate,Max_Response_Days,Min_Faculty_PhD_%,Min_Library_Books,Min_Lab_Facilities
+R001,University,40.0,70.0,60.0,,,
+R002,Technical_Institute,35.0,75.0,45.0,,,
+R003,College,30.0,80.0,30.0,,,
+R004,Affiliated_College,25.0,85.0,20.0,,,
+R005,All,,,,20.0,5000.0,5.0
